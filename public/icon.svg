@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131E30"/>
+      <stop offset="100%" stop-color="#090F19"/>
+    </linearGradient>
+    <linearGradient id="hsr" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E65341"/>
+      <stop offset="100%" stop-color="#F5A623"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Editorial topographic rings -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#1E304A" stroke-width="2"/>
+  <circle cx="256" cy="256" r="142" fill="none" stroke="#1E304A" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <!-- Cross-corridor rail arcs -->
+  <path d="M96 346 C176 312, 212 224, 272 192 C332 160, 384 156, 424 128" fill="none" stroke="url(#hsr)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M120 156 C192 206, 260 250, 396 364" fill="none" stroke="#3E8EF7" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+  <path d="M272 192 C308 242, 344 264, 412 248" fill="none" stroke="#E65341" stroke-width="10" stroke-linecap="round" stroke-dasharray="16 14"/>
+  <!-- Major Hub Node -->
+  <circle cx="272" cy="192" r="24" fill="#0B111B" stroke="#F5A623" stroke-width="8"/>
+  <circle cx="272" cy="192" r="7" fill="#FFFFFF"/>
+  <!-- Secondary Hub Nodes -->
+  <circle cx="176" cy="276" r="13" fill="#0B111B" stroke="#E65341" stroke-width="5"/>
+  <circle cx="348" cy="322" r="12" fill="#0B111B" stroke="#3E8EF7" stroke-width="5"/>
+</svg>

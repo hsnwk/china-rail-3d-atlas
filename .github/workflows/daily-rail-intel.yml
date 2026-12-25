@@ -1,0 +1,37 @@
+name: Daily China Railway Intel & Map Auto-Sync
+
+on:
+  schedule:
+    # 每天北京时间 04:00 (UTC 20:00) 自动检索国内最新铁路开通/联调/开工进展并更新快照与高置信度线路状态
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-railway-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Crawl latest Chinese railway news & update snapshot / verified openings
+        run: node server/intel-server.mjs --once --export-snapshot --auto-apply
+
+      - name: Commit & push updated railway data (triggers EdgeOne Pages auto-deploy)
+        run: |
+          git config user.name "china-rail-atlas-bot"
+          git config user.email "bot@china-rail-atlas.local"
+          git add public/data/intel-snapshot.json public/data/china-rail-full.geojson
+          if git diff --cached --quiet; then
+            echo "No railway intelligence changes detected today."
+          else
+            git commit -m "chore(intel): auto-sync daily railway news & milestones"
+            git push
+          fi

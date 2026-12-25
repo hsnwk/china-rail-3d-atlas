@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.zip
+
+# Local private state & environment variables (never commit API keys!)
+server/data/
+.env
+.env.*
+.vercel/
+.edgeone/
+
+# Unused legacy / oversized local intermediate data
+public/data/china-stations-full.geojson
+public/data/intel-state.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db

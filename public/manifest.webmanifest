@@ -1,0 +1,20 @@
+{
+  "name": "中国铁路全息立体路网图谱",
+  "short_name": "中国铁路图谱",
+  "description": "中国全国 100–400 km/h 客运高铁、普速共线与重载货运 3D 地形交互式路网图谱",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B111B",
+  "theme_color": "#0B111B",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
