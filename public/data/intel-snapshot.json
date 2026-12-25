@@ -1,7 +1,21 @@
 {
-  "last_synced_at": "2026-12-25T16:36:38.757Z",
+  "last_synced_at": "2026-12-25T23:42:16.331Z",
   "total_fetched": 20,
   "news": [
+    {
+      "id": "7099b5c950c1",
+      "title": "衢丽铁路全线最长连续梁合龙",
+      "summary": "12月25日凌晨，由浙江交通集团投资建设、中铁十一局承建的衢丽铁路衢江特大桥跨衢江连续梁顺利合龙，这也是衢丽铁路全线最长连续梁，为后续施工推进奠定基础。 　　衢丽铁路西起浙江衢州，东至丽水，全长约160公里。衢丽铁路建成后，将进一步完善区域铁路网布局，有效促进浙西南地区旅游资源开发",
+      "source": "证券时报",
+      "url": "https://finance.eastmoney.com/a/202612263964696279.html",
+      "published_at": "2026-12-26 01:07:17",
+      "category": "construction",
+      "confidence": 82,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
     {
       "id": "6c1ff0451701",
       "title": "圆梦高铁！济滨高铁将于12月26日开通运营",
@@ -183,20 +197,6 @@
       "source": "上观新闻",
       "url": "https://finance.eastmoney.com/a/202612253963727317.html",
       "published_at": "2026-12-25 06:17:04",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "da1d47403062",
-      "title": "12月28日起全国铁路调图 长三角客货列车开行对数将创新高",
-      "summary": "中新社上海12月24日电 记者24日从中国铁路上海局集团有限公司获悉，12月28日零时起，全国铁路将实施2027年第一季度列车运行图。调图后，长三角铁路旅客列车、货物列车开行总数将分别达到1476对、1383.5对，较目前运行图分别增加40.5对、0.5对，客货列车开行对数均创历史新高",
-      "source": "中国新闻网",
-      "url": "https://finance.eastmoney.com/a/202612243963426952.html",
-      "published_at": "2026-12-24 17:32:43",
       "category": "general",
       "confidence": 68,
       "extracted_date": "2026-12-28",
@@ -632,7 +632,7 @@
   "proposals": [
     {
       "id": "alert-4ce6c77d613f",
-      "created_at": "2026-12-25T11:14:57.766Z",
+      "created_at": "2026-12-25T23:42:16.331Z",
       "status": "pending",
       "proposal_type": "new_line_alert",
       "line_id": null,
@@ -650,7 +650,7 @@
     },
     {
       "id": "alert-4575366fede6",
-      "created_at": "2026-12-25T11:14:57.766Z",
+      "created_at": "2026-12-25T23:42:16.331Z",
       "status": "pending",
       "proposal_type": "new_line_alert",
       "line_id": null,
@@ -668,7 +668,7 @@
     },
     {
       "id": "alert-636f56275cb4",
-      "created_at": "2026-12-25T11:14:57.765Z",
+      "created_at": "2026-12-25T23:42:16.330Z",
       "status": "pending",
       "proposal_type": "new_line_alert",
       "line_id": null,
@@ -686,7 +686,7 @@
     }
   ],
   "settings": {
-    "autoAcceptHighConfidence": false,
+    "autoAcceptHighConfidence": true,
     "syncIntervalMinutes": 60,
     "llmBaseUrl": "",
     "llmApiKey": "",
