@@ -164,20 +164,28 @@ export default function App() {
     };
   }, []);
 
-  // Load live intelligence state from /api/intel (local Node or Vercel Serverless), with graceful static snapshot fallback
+  const parseJsonResponse = async <T,>(res: Response): Promise<T> => {
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) {
+      throw new Error('STATIC_HTML_RESPONSE');
+    }
+    return (await res.json()) as T;
+  };
+
+  // Load live intelligence state from /api/intel (local Node or EdgeOne Edge Function), with graceful static snapshot fallback
   const fetchIntelState = useCallback(async () => {
     setIntelLoading(true);
     setIntelError(null);
     try {
       const res = await fetch('/api/intel');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = (await res.json()) as IntelPayload;
+      const data = await parseJsonResponse<IntelPayload>(res);
       setIntel(data);
     } catch {
       try {
         const snapRes = await fetch('/data/intel-snapshot.json');
         if (snapRes.ok) {
-          const snapData = (await snapRes.json()) as IntelPayload;
+          const snapData = await parseJsonResponse<IntelPayload>(snapRes);
           setIntel(snapData);
           return;
         }
@@ -200,12 +208,18 @@ export default function App() {
     try {
       const res = await fetch('/api/intel/sync', { method: 'POST' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = (await res.json()) as IntelPayload;
+      const data = await parseJsonResponse<IntelPayload>(res);
       setIntel(data);
       const pending = (data.proposals ?? []).filter((p) => p.status === 'pending').length;
       showToast(`已同步最新铁路动态 · 收录 ${data.news.length} 篇稿件，待审变更 ${pending} 条`);
     } catch (e) {
-      setIntelError(`联网检索失败：${e instanceof Error ? e.message : String(e)}`);
+      if (e instanceof Error && e.message === 'STATIC_HTML_RESPONSE') {
+        setIntelError(
+          '当前访问的是纯静态快照页（无云端检索接口），请改用实时云端版地址 https://china-rail-live.edgeone.dev/ 进行实时更新。'
+        );
+      } else {
+        setIntelError(`联网检索失败：${e instanceof Error ? e.message : String(e)}`);
+      }
     } finally {
       setIntelSyncing(false);
     }
@@ -213,6 +227,7 @@ export default function App() {
 
   const handleApplyProposal = useCallback(
     async (proposalId: string) => {
+      const targetProp = intel?.proposals.find((p) => p.id === proposalId);
       try {
         const res = await fetch('/api/intel/apply-proposal', {
           method: 'POST',
@@ -220,11 +235,11 @@ export default function App() {
           body: JSON.stringify({ proposalId }),
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = (await res.json()) as {
+        const data = await parseJsonResponse<{
           ok: boolean;
           updatedFeature?: HsrLineFeature | null;
           intel?: IntelPayload;
-        };
+        }>(res);
         if (data.intel) setIntel(data.intel);
         if (data.updatedFeature) {
           const feat = data.updatedFeature;
@@ -236,11 +251,55 @@ export default function App() {
           }));
           showToast(`已采纳入图：${feat.properties.name}`);
         }
-      } catch (e) {
-        setIntelError(`采纳提案失败：${e instanceof Error ? e.message : String(e)}`);
+      } catch {
+        // Stateless cloud Edge Function fallback: apply directly to map & persist in local IndexedDB
+        if (!targetProp) {
+          setIntelError('未找到对应变更提案');
+          return;
+        }
+        setIntel((prev) =>
+          prev
+            ? {
+                ...prev,
+                proposals: prev.proposals.map((p) =>
+                  p.id === proposalId ? { ...p, status: 'applied' } : p
+                ),
+              }
+            : prev
+        );
+        if (targetProp.line_id && targetProp.proposal_type === 'stage_upgrade') {
+          setLines((prev) => {
+            const next: HsrLinesGeoJSON = {
+              ...prev,
+              features: prev.features.map((f) => {
+                if (f.properties.line_id !== targetProp.line_id) return f;
+                return {
+                  ...f,
+                  properties: {
+                    ...f.properties,
+                    status: targetProp.proposed_status,
+                    sub_stage: targetProp.proposed_sub_stage,
+                    open_year: targetProp.proposed_open_year ?? f.properties.open_year,
+                    operating_speed:
+                      targetProp.proposed_status === 'operational'
+                        ? f.properties.operating_speed ?? f.properties.design_speed
+                        : f.properties.operating_speed,
+                    notes: `${targetProp.proposed_note}（来源：${targetProp.evidence_source}）`,
+                  },
+                };
+              }),
+            };
+            void saveDatasetToIdb('lines', next);
+            return next;
+          });
+          setIsCustomDataset(true);
+          showToast(`已在当前设备采纳入图：${targetProp.line_name}`);
+        } else {
+          showToast(`已标记收录：${targetProp.line_name}`);
+        }
       }
     },
-    [showToast]
+    [intel, showToast]
   );
 
   const handleDismissProposal = useCallback(
@@ -252,11 +311,21 @@ export default function App() {
           body: JSON.stringify({ proposalId }),
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = (await res.json()) as { intel?: IntelPayload };
+        const data = await parseJsonResponse<{ intel?: IntelPayload }>(res);
         if (data.intel) setIntel(data.intel);
         showToast('已忽略该变更提案');
       } catch {
-        // ignore
+        setIntel((prev) =>
+          prev
+            ? {
+                ...prev,
+                proposals: prev.proposals.map((p) =>
+                  p.id === proposalId ? { ...p, status: 'dismissed' } : p
+                ),
+              }
+            : prev
+        );
+        showToast('已在当前设备忽略该变更提案');
       }
     },
     [showToast]

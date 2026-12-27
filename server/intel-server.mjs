@@ -127,12 +127,31 @@ function buildLineMatchers(railFc) {
     if (p.parent_line_name && p.parent_line_name.length >= 3) {
       aliases.add(p.parent_line_name);
     }
-    // Special well-known short aliases
+    // Special well-known short aliases & 2026 newly opened lines
     if (p.line_id === 'huyurong-beiyanjiang') aliases.add('北沿江高铁');
     if (p.line_id === 'huyurong-yifu') aliases.add('宜涪高铁');
     if (p.line_id === 'huyurong-hewu') aliases.add('合武高铁');
     if (p.line_id === 'sichuan-tibet-yalin') aliases.add('川藏铁路');
     if (p.line_id === 'luoruo-freight') aliases.add('罗若铁路');
+    if (p.name.includes('衡港')) {
+      aliases.add('衡水至黄骅港高铁');
+      aliases.add('衡水至黄骅港');
+      aliases.add('衡港高铁');
+    }
+    if (p.name.includes('济滨')) {
+      aliases.add('济滨高铁');
+      aliases.add('津潍高铁济南联络线');
+    }
+    if (p.name.includes('南珠')) {
+      aliases.add('南珠高铁');
+      aliases.add('玉林北至岑溪东');
+      aliases.add('玉岑铁路');
+    }
+    if (p.name.includes('广湛')) aliases.add('广湛高铁');
+    if (p.name.includes('包银')) aliases.add('包银高铁');
+    if (p.name.includes('淮蚌')) aliases.add('淮蚌高铁');
+    if (p.name.includes('淮阜')) aliases.add('淮阜高铁');
+    if (p.name.includes('巢马')) aliases.add('巢马高铁');
 
     matchers.push({
       line_id: p.line_id,
@@ -151,7 +170,9 @@ function buildLineMatchers(railFc) {
 const RAIL_INCLUDE_RE =
   /(高铁|高速铁路|铁路|客运专线|客专|城际铁路|重载铁路|货运铁路|中欧班列|联调联试|动车组|铁路网|火车站|铁路公司|铁路项目|铺轨|架梁|隧道贯通)/;
 const NOISE_EXCLUDE_RE =
-  /(涨停|跌停|主力资金|股价|收盘|龙虎榜|中纪委|违纪|白酒|光伏|基金净值|融资融券|股吧|业绩预告|研报|买入评级|大宗交易|期货主力|地产债|马来西亚|匈塞铁路|匈牙利|雅万高铁|印尼|坦赞|蒙内|非洲|墨西哥|沙特|俄罗斯铁路|日本新干线|美国高铁)/;
+  /(涨停|跌停|主力资金|股价|收盘|龙虎榜|中纪委|违纪|白酒|光伏|基金净值|融资融券|股吧|业绩预告|研报|买入评级|大宗交易|期货主力|地产债|马来西亚|马东铁|东海岸铁路|匈塞铁路|匈牙利|雅万高铁|印尼|坦赞|蒙内|非洲|墨西哥|玛雅铁路|沙特|俄罗斯铁路|日本新干线|美国高铁|洗衣机|生产基地|晶圆|硅光|财闻联播|半导体)/;
+const ANNIVERSARY_RE =
+  /(周年|满月|开通运营\s*\d+\s*年|通车\s*\d+\s*年|运营\s*\d+\s*周年|累计发送旅客)/;
 
 async function fetchEastmoneyQuery(keyword, pageSize = 12) {
   const url =
@@ -193,12 +214,16 @@ async function fetchEastmoneyQuery(keyword, pageSize = 12) {
 function classifyArticle(title, content) {
   const text = `${title} ${content}`;
   const isSpeculative = /(预计|力争|拟于|有望|计划于|建议|谋划|展望|争取|有望于)/.test(text);
+  const isAnniversary = ANNIVERSARY_RE.test(title);
 
   let category = 'general';
   let inferredStage = null;
   let confidence = 68;
 
-  if (/(开通运营|正式开通|通车运营|建成通车|首趟.*发车|开通试运营|全线贯通运营)/.test(title)) {
+  if (
+    !isAnniversary &&
+    /(开通运营|正式开通|通车运营|建成通车|首趟.*发车|开通试运营|全线贯通运营)/.test(title)
+  ) {
     category = 'opened';
     inferredStage = 'operational';
     confidence = isSpeculative ? 66 : 92;
@@ -223,13 +248,14 @@ function classifyArticle(title, content) {
 
   // Extract concrete Chinese date e.g. "2026年12月26日" or "12月26日"
   let extractedDate = null;
+  const currentYear = new Date().getFullYear();
   const fullDateMatch = text.match(/(202\d|203\d)年(\d{1,2})月(\d{1,2})日/);
   if (fullDateMatch) {
     extractedDate = `${fullDateMatch[1]}-${fullDateMatch[2].padStart(2, '0')}-${fullDateMatch[3].padStart(2, '0')}`;
   } else {
     const mdMatch = title.match(/(\d{1,2})月(\d{1,2})日/);
     if (mdMatch) {
-      extractedDate = `2026-${mdMatch[1].padStart(2, '0')}-${mdMatch[2].padStart(2, '0')}`;
+      extractedDate = `${currentYear}-${mdMatch[1].padStart(2, '0')}-${mdMatch[2].padStart(2, '0')}`;
     }
   }
 
@@ -396,15 +422,19 @@ async function runLiveSync() {
     lineMatchers = buildLineMatchers(railFc);
 
     const queries = [
-      '高铁开通',
+      '高铁开通运营',
       '铁路开通运营',
+      '新线开通运营',
       '高铁联调联试',
-      '铁路开工',
-      '铁路规划',
+      '铁路开工建设',
+      '高速铁路可研批复',
       '货运铁路',
-      '渝昆高铁',
-      '雄商高铁',
+      '银巴铁路',
+      '衡港高铁',
+      '济滨高铁',
+      '南珠高铁',
       '成渝中线',
+      '渝昆高铁',
       '川藏铁路',
     ];
 
@@ -461,6 +491,15 @@ async function runLiveSync() {
       }
     }
 
+    // Prune stale false-positive anniversary / noise / generic policy proposals from previous cached state
+    state.proposals = state.proposals.filter(
+      (p) =>
+        !ANNIVERSARY_RE.test(p.evidence_title || '') &&
+        !ANNIVERSARY_RE.test(p.line_name || '') &&
+        !NOISE_EXCLUDE_RE.test(p.evidence_title || '') &&
+        !(p.proposal_type === 'new_line_alert' && /^(年|个|全国|国家|全省|我省)/.test(p.line_name || ''))
+    );
+
     // Generate or merge Update Proposals without duplicating existing pending/dismissed ones
     const existingProposalIds = new Set(state.proposals.map((p) => p.id));
 
@@ -514,11 +553,16 @@ async function runLiveSync() {
       } else if (item.category === 'opened' || item.category === 'joint_testing' || item.category === 'approved') {
         // Brand-new line opening / approval alert not yet matched to an engineering segment
         const pid = `alert-${item.id}`;
-        if (!existingProposalIds.has(pid)) {
+        const lineGuessMatch = item.title.match(
+          /([\u4e00-\u9fa5]{2,12}(?:高铁|高速铁路|铁路|客专|城际)[\u4e00-\u9fa5]{0,10}段?)/
+        );
+        const lineGuess = lineGuessMatch?.[1] || '';
+        const isGenericPolicy =
+          !lineGuess ||
+          /^(年|个|全国|国家|全省|我省|高速铁路总|铁路总|铁路网|铁路有限公司)/.test(lineGuess) ||
+          /(总里程|规划|投资|护航|监控系统)/.test(lineGuess);
+        if (!isGenericPolicy && !existingProposalIds.has(pid)) {
           existingProposalIds.add(pid);
-          const lineGuess =
-            item.title.match(/([\u4e00-\u9fa5]{2,12}(?:高铁|高速铁路|铁路|客专|城际)[\u4e00-\u9fa5]{0,10}段?)/)?.[1] ||
-            item.title.slice(0, 18);
           state.proposals.unshift({
             id: pid,
             created_at: new Date().toISOString(),

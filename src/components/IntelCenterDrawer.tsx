@@ -415,7 +415,7 @@ export function IntelCenterDrawer({
                     </span>
                     <div className="flex items-center gap-1">
                       <span className="px-1.5 py-0.5 rounded bg-[var(--surface-canvas)] text-[var(--text-secondary)]">
-                        {SERVICE_TYPE_META[ms.service_type].shortLabel}
+                        {(SERVICE_TYPE_META[ms.service_type] ?? SERVICE_TYPE_META.passenger_hsr).shortLabel}
                       </span>
                       <span
                         className="px-1.5 py-0.5 rounded font-medium"
