@@ -78,7 +78,14 @@ const KNOWN_LINES = [
   { re: /^福厦高速|^福厦客专/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿海通道'], start: 2017, open: 2023, bt: 84.3, km: 277 },
   { re: /^贵南高速|^贵南客专/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['包（银）海通道'], start: 2016, open: 2023, bt: 90.0, km: 482 },
   { re: /^沈佳高速|^敦白|^牡佳/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['绥满通道'], start: 2016, open: 2021, bt: 62.0 },
-  { re: /^京张高速|^京包客专/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2016, open: 2019, bt: 66.2, km: 174 },
+  { re: /^京张高速|^京张高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2016, open: 2019, bt: 66.2, km: 174 },
+  { re: /^京包客专/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2016, open: 2019, bt: 55.0, notes: '京兰通道核心高铁干线（北京北—清河—张家口—乌兰察布—呼和浩特东—包头），其中京张段（174km）按 350km/h 智能化高标运营，张呼及呼包段按 250km/h 运营。' },
+  { re: /^济滨高速|^济滨高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿海通道', '京沪通道'], start: 2022, open: 2026, bt: 86.0, km: 145, notes: '新建天津至潍坊高铁济南联络线（济滨高铁），2026年12月26日正式开通运营，设济南东、遥墙机场、济阳、商河、惠民、滨州6站。' },
+  { re: /^南珠高速|^南珠高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['广昆通道'], start: 2019, open: 2026, bt: 82.0, notes: '南宁至珠海高速铁路（南珠高铁），南玉段已开通，玉林北至岑溪东段于2026年12月26日开通运营（设计时速350km/h）。' },
+  { re: /^衡港高速|^衡港高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京沪通道'], start: 2022, open: 2026, bt: 84.0, km: 224, notes: '衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，定于2026年12月28日正式开通运营。' },
+  { re: /^广湛高速|^广湛高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿海通道'], start: 2019, open: 2025, bt: 78.1, km: 401, notes: '广湛高速铁路于2025年12月22日建成通车，2026年1月引入广州站并与广汕、汕汕高铁跨线贯通。' },
+  { re: /^包银高速|^包银高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2018, open: 2025, bt: 54.0, km: 519, notes: '包银高速铁路（包头至银川）于2025年12月23日全线贯通运营，设计时速250km/h；其支线银巴铁路定于2026年12月28日开通运营。' },
+  { re: /^淮蚌高速|^淮阜高速|^巢马高速/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿江通道', '京港（台）通道'], start: 2021, open: 2026, bt: 85.0 },
   { re: /^宁杭高速|^杭甬高速|^沪宁城际|^合蚌客专/, speed: 350, op: 300, svc: 'passenger_hsr', corridors: ['沿海通道', '京沪通道'], start: 2008, open: 2013, bt: 85.0 },
   { re: /^渝昆高速|^渝昆高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['京昆通道'], start: 2019, open: 2024, bt: 78.5, km: 192 },
   { re: /^沪宁沿江|^南沿江/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿江通道'], start: 2018, open: 2023, bt: 93.0, km: 279 },
@@ -252,9 +259,9 @@ function classifyLine(name, enName, routeKm) {
     for (const rule of KNOWN_LINES) {
       if (rule.re.test(name)) {
         const normalizedSpeed = rule.speed === 300 ? 350 : rule.speed;
-        // Only apply official_km when measured geometry is in the same order of magnitude (never overwrite a 15km stub with 2298km!)
+        // Only apply official_km when measured geometry matches order of magnitude on BOTH lower & upper bounds!
         const validOfficialKm =
-          rule.km && routeKm >= rule.km * 0.35 ? rule.km : null;
+          rule.km && routeKm >= rule.km * 0.6 && routeKm <= rule.km * 1.45 ? rule.km : null;
         return {
           design_speed: normalizedSpeed,
           operating_speed: rule.op,
@@ -510,18 +517,18 @@ const CURATED_FUTURE_LINES = [
     parent_line_id: 'jinggangtai-hsr',
     parent_line_name: '京港（台）通道',
     corridors: ['京港（台）通道'],
-    status: 'under_construction',
-    sub_stage: 'joint_testing',
+    status: 'operational',
+    sub_stage: 'operational',
     service_type: 'passenger_hsr',
     design_speed: 350,
-    operating_speed: null,
+    operating_speed: 350,
     length_km: 552,
     bridge_tunnel_ratio: 93.8,
     start_year: 2022,
     open_year: 2026,
     anchors: [[116.1782,39.0486,12],[115.865,38.185,18],[115.6584,37.6562,23],[115.8819,36.4472,34],[115.5678,35.2226,48],[115.6525,34.4426,52]],
     explicit_station_ids: ['st-xiongan', 'st-hengshui-south', 'st-liaocheng-west', 'st-heze-east', 'st-shangqiu'],
-    notes: '京港（台）通道关键北段，以桥代路占比超 93%，2026 年冲刺联调联试。',
+    notes: '京港高铁雄安至商丘段于2026年9月28日正式开通运营，全长552公里，设计时速350km/h，以桥代路占比超93%。',
   },
   {
     line_id: 'yukun-yungui',
@@ -693,17 +700,17 @@ const CURATED_FUTURE_LINES = [
     parent_line_id: 'wuxi-hsr',
     parent_line_name: '武西高速铁路',
     corridors: ['陆桥通道', '沿江通道'],
-    status: 'under_construction',
-    sub_stage: 'joint_testing',
+    status: 'operational',
+    sub_stage: 'operational',
     service_type: 'passenger_hsr',
     design_speed: 350,
-    operating_speed: null,
+    operating_speed: 350,
     length_km: 256,
     bridge_tunnel_ratio: 94.9,
     start_year: 2021,
     open_year: 2026,
     anchors: [[108.9388,34.3766,388],[109.42,34.12,720],[109.94,33.86,980],[110.42,33.25,520],[110.78,32.65,245]],
-    notes: '桥隧比高达 94.9% 的秦岭高速穿山干线，建成后武汉至西安缩短至 2.5 小时。',
+    notes: '西十高速铁路于2026年6月30日正式开通运营，西安东站同步投用，武西高铁全线贯通，西安至武汉最快2小时41分。',
   },
   {
     line_id: 'jinwei-weisu-hsr',
@@ -742,24 +749,6 @@ const CURATED_FUTURE_LINES = [
     notes: '建设世界最长高速铁路跨海大桥——杭州湾跨海铁路桥（全长 29.2 公里）。',
   },
   {
-    line_id: 'guangzhan-hsr',
-    name: '广湛高速铁路（广州—湛江）',
-    parent_line_id: 'guangzhan-hsr',
-    parent_line_name: '沿海通道粤西段',
-    corridors: ['沿海通道'],
-    status: 'under_construction',
-    sub_stage: 'joint_testing',
-    service_type: 'passenger_hsr',
-    design_speed: 350,
-    operating_speed: null,
-    length_km: 401,
-    bridge_tunnel_ratio: 78.1,
-    start_year: 2019,
-    open_year: 2026,
-    anchors: [[113.26,23.15,15],[112.95,22.92,18],[112.02,22.25,45],[111.05,21.82,35],[110.36,21.27,16]],
-    notes: '粤西首条 350km/h 高铁干线，穿湛江湾海底隧道，将广州至湛江压缩至 1.5 小时。',
-  },
-  {
     line_id: 'yanyu-hsr',
     name: '延榆高速铁路（延安—榆林）',
     parent_line_id: 'yanyu-hsr',
@@ -776,24 +765,6 @@ const CURATED_FUTURE_LINES = [
     open_year: 2028,
     anchors: [[109.49,36.58,958],[109.95,37.18,1080],[110.22,37.52,920],[109.74,38.28,1065]],
     notes: '穿越黄土高原沟壑区的 350km/h 干线，将榆林纳入国家高速铁路网。',
-  },
-  {
-    line_id: 'baoyin-hsr',
-    name: '包银高速铁路（包头—银川）',
-    parent_line_id: 'baoyin-hsr',
-    parent_line_name: '京兰通道西北段',
-    corridors: ['京兰通道'],
-    status: 'under_construction',
-    sub_stage: 'joint_testing',
-    service_type: 'passenger_hsr',
-    design_speed: 250,
-    operating_speed: null,
-    length_km: 519,
-    bridge_tunnel_ratio: 54.0,
-    start_year: 2018,
-    open_year: 2026,
-    anchors: [[109.84,40.62,1045],[108.65,40.75,1030],[107.41,40.74,1038],[106.82,39.67,1080],[106.38,39.02,1100],[106.16,38.48,1112]],
-    notes: '京兰通道最后贯通拼图，贯通后呼包鄂与银川、兰州全线动车直连。',
   },
   {
     line_id: 'sichuan-tibet-yalin',
@@ -991,29 +962,45 @@ async function run() {
     epToLine.set(epKey(pts[pts.length - 1]), norm);
   };
 
-  // 0. Load any local Overpass patch_*.json files (fills HDX source holes like Shangqiu-Xiaoxian!)
+  // 0. Load any local Overpass patch_*.json files (fills HDX source holes & polygon-mapped railway stations!)
   const cacheDir = path.dirname(RAW_FILE);
   if (fs.existsSync(cacheDir)) {
     for (const fn of fs.readdirSync(cacheDir)) {
       if (!fn.startsWith('patch_') || !fn.endsWith('.json')) continue;
       try {
         const patchData = JSON.parse(fs.readFileSync(path.join(cacheDir, fn), 'utf8'));
-        let patched = 0;
+        let patchedWays = 0;
+        let patchedStations = 0;
         for (const el of patchData.elements || []) {
-          if (el.type !== 'way' || !Array.isArray(el.geometry) || el.geometry.length < 2) continue;
           const tags = el.tags || {};
-          const rawName = tags['name:zh'] || tags.name || '';
-          const pts = el.geometry.map((g) => [Number(g.lon.toFixed(4)), Number(g.lat.toFixed(4))]);
-          const norm = normalizeName(rawName);
-          if (norm) {
-            if (/地铁|轻轨|有轨电车|磁浮|单轨|Subway|Metro|Tram/i.test(`${norm} ${tags['name:en'] || ''}`)) continue;
-            addNamedWay(norm, rawName, tags['name:en'] || '', '', pts);
-            patched++;
-          } else {
-            unnamedWays.push(pts);
+          if (el.type === 'way' && Array.isArray(el.geometry) && el.geometry.length >= 2) {
+            const rawName = tags['name:zh'] || tags.name || '';
+            const pts = el.geometry.map((g) => [Number(g.lon.toFixed(4)), Number(g.lat.toFixed(4))]);
+            const norm = normalizeName(rawName);
+            if (norm) {
+              if (/地铁|轻轨|有轨电车|磁浮|单轨|Subway|Metro|Tram/i.test(`${norm} ${tags['name:en'] || ''}`)) continue;
+              addNamedWay(norm, rawName, tags['name:en'] || '', '', pts);
+              patchedWays++;
+            } else {
+              unnamedWays.push(pts);
+            }
+          } else if (tags.railway === 'station' && typeof el.lon === 'number' && typeof el.lat === 'number') {
+            const nm = (tags['name:zh'] || tags.name || '').trim();
+            if (!nm) continue;
+            if (/地铁|轻轨|有轨|磁浮|Metro|Subway|MTR|MRT|Line \d/i.test(`${nm} ${tags['name:en'] || ''}`)) continue;
+            rawStations.push({
+              name: nm.endsWith('站') ? nm : `${nm}站`,
+              rawName: nm,
+              pinyin: tags['name:en'] || '',
+              province: '',
+              city: '',
+              lng: Number(el.lon.toFixed(4)),
+              lat: Number(el.lat.toFixed(4)),
+            });
+            patchedStations++;
           }
         }
-        console.log(`[Patch] Loaded ${patched} named ways from ${fn}`);
+        console.log(`[Patch] Loaded ${patchedWays} named ways, ${patchedStations} stations from ${fn}`);
       } catch (e) {
         console.warn('[Patch] Failed to load', fn, e.message);
       }
@@ -1291,8 +1278,11 @@ async function run() {
     const sourceWays = group.upWays.concat(group.downWays, group.otherWays);
 
     const exactChains = mergeConnectedWays(sourceWays, 0.0008);
-    const yardMerged = mergeConnectedWays(exactChains, 0.0065);
-    const dedupedChains = clipParallelChains(yardMerged)
+    const yardMerged = mergeConnectedWays(exactChains, 0.0085);
+    const rawDeduped = clipParallelChains(yardMerged);
+    // Gentle collinear bridge (<= ~2.2km) across underground station halls / short unmapped tunnels
+    const bridgedChains = mergeConnectedWays(rawDeduped, 0.02);
+    const dedupedChains = bridgedChains
       .map((c) => rdpSimplify(c, 0.00055))
       .filter((c) => c.length >= 2);
 
@@ -1409,11 +1399,11 @@ async function run() {
   // Deduplicate stations by name + ~2km cell and keep those near actual railway lines
   const seenStationKey = new Set();
   const MAJOR_HUB_NAMES = new Set([
-    '北京南站','北京西站','北京丰台站','北京站','北京北站','北京朝阳站','雄安站','天津站','天津西站','石家庄站',
-    '太原南站','呼和浩特东站','沈阳北站','长春西站','哈尔滨西站','上海虹桥站','上海站','上海南站','南京南站','杭州东站',
-    '合肥南站','福州站','厦门北站','南昌西站','济南西站','青岛北站','郑州东站','武汉站','汉口站','长沙南站',
-    '广州南站','广州白云站','深圳北站','南宁东站','海口东站','重庆北站','重庆西站','重庆东站','成都东站','贵阳北站',
-    '贵阳东站','昆明南站','拉萨站','林芝站','西安北站','兰州西站','西宁站','银川站','乌鲁木齐站','徐州东站','襄阳东站',
+    '北京南站','北京西站','北京丰台站','北京站','北京北站','清河站','北京朝阳站','雄安站','大兴机场站','天津站','天津西站','滨海站','石家庄站',
+    '太原南站','呼和浩特东站','沈阳北站','长春西站','哈尔滨西站','上海虹桥站','上海站','上海南站','上海松江站','南京南站','杭州东站','杭州西站',
+    '合肥南站','福州站','厦门北站','南昌西站','南昌东站','济南西站','济南东站','青岛北站','郑州东站','武汉站','汉口站','长沙南站',
+    '广州南站','广州白云站','广州站','深圳北站','福田站','南宁东站','海口东站','重庆北站','重庆西站','重庆东站','成都东站','贵阳北站',
+    '贵阳东站','昆明南站','拉萨站','林芝站','西安北站','西安东站','兰州西站','西宁站','银川站','乌鲁木齐站','徐州东站','襄阳东站',
     '大同站','秦皇岛站','怀化南站','株洲站','柳州站','宜宾站','万州北站','广元站','宝鸡站','商丘站','菏泽东站'
   ]);
 

@@ -253,6 +253,10 @@ const MINOR_STATION_BAN_RE =
 
 // 全国重要地级市与干线核心客站白名单（确保省级缩放清晰呈现，绝不被压入 Tier 3）
 const PREFECTURE_TIER2_SET = new Set([
+  '北京北站','清河站','北京朝阳站','八达岭长城站','延庆站','大兴机场站','滨海站','滨海西站','雄安站',
+  '杭州西站','福田站','新塘站','海口东站','南昌西站','南昌东站','珠海站','上海松江站','上海东站',
+  '南京北站','郑州航空港站','武汉东站','天府机场站','广州白云站','青岛西站','济南东站','遥墙机场站',
+  '太子城站','崇礼站','容县南站','岑溪东站',
   '无锡站','无锡东站','常州站','常州北站','苏州站','苏州北站','昆山南站','镇江站','镇江南站','丹阳站',
   '扬州站','扬州东站','泰州站','盐城站','连云港站','淮安东站','宿迁站','南通站','南通西站','张家港站','常熟站','太仓站','江阴站',
   '宁波站','嘉兴南站','绍兴北站','湖州站','金华站','温州南站','台州站','义乌站','衢州站','丽水站','舟山站',
@@ -438,6 +442,13 @@ function run() {
       // 严禁对未核实线路编造假年份：保持 open_year / start_year 为 null
     }
 
+    // 衡港高速线定于 2026-12-28 开通，保持联调联试状态直至正式开通日转正
+    if (/^衡港高速/.test(nm) && p.status === 'operational') {
+      p.status = 'under_construction';
+      p.sub_stage = 'joint_testing';
+      p.operating_speed = null;
+    }
+
     // 保留手写高精在建/规划线路的显式站点列表；其余线路清空旧 station_ids，后续按真实点线距离重新精确构建
     if (!Array.isArray(p.explicit_station_ids) || p.explicit_station_ids.length === 0) {
       p.station_ids = [];
@@ -507,7 +518,7 @@ function run() {
       const { distKm, alongKm } = projectPointOnLine([lng, lat], lf.geometry);
       const limit =
         strictHsr && lf.properties.service_type === 'passenger_hsr'
-          ? Math.min(maxDistKm, 0.28)
+          ? Math.min(maxDistKm, 0.85)
           : maxDistKm;
       if (distKm <= limit) {
         matches.push({ lineId: lid, distKm, alongKm });
@@ -634,8 +645,8 @@ function run() {
       continue;
     }
 
-    // 点到线路真实距离校验：对高铁线采用严格 0.28 km 且禁止货运/港口/编组小站挂入高铁序列
-    const maxDist = isMajorT1 ? 2.5 : isPrefectureT2 ? 1.5 : 0.55;
+    // 点到线路真实距离校验：已通过 12306 官方白名单的真实国铁客站（含地下站/大型站房质心）放宽至 1.15km（高铁 0.85km），防止误杀真实高铁站
+    const maxDist = isMajorT1 ? 2.8 : isPrefectureT2 ? 2.2 : in12306 ? 1.15 : 0.45;
     const matches = findAttachedLines(lng, lat, maxDist, !isMajorT1 && !isPrefectureT2, cleanName);
     if (matches.length === 0 && !isMajorT1 && !isPrefectureT2) {
       purgedFarFromTrack++;

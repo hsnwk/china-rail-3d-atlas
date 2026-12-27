@@ -47,6 +47,7 @@ export default function App() {
   const [stations, setStations] = useState<HsrStationsGeoJSON>(BUILTIN_STATIONS_GEOJSON);
   const [detailStations, setDetailStations] = useState<HsrStationsGeoJSON | null>(null);
   const [isCustomDataset, setIsCustomDataset] = useState(false);
+  const [hasCustomStations, setHasCustomStations] = useState(false);
   const [loadingNational, setLoadingNational] = useState(true);
 
   const [selectedLineId, setSelectedLineId] = useState<string | null>(null);
@@ -126,15 +127,24 @@ export default function App() {
   // Hydrate persisted custom GeoJSON from IndexedDB, or load full national 100-400 km/h network
   useEffect(() => {
     let active = true;
-    Promise.all([
-      loadDatasetFromIdb<HsrLinesGeoJSON>('lines'),
-      loadDatasetFromIdb<HsrStationsGeoJSON>('stations'),
-    ]).then(async ([savedLines, savedStations]) => {
+    const DATA_VERSION = '2026-12-27-v3';
+    const prevVer = localStorage.getItem('china-hsr-atlas-data-version');
+    const clearStale = prevVer !== DATA_VERSION
+      ? clearAllDatasetsFromIdb().then(() => localStorage.setItem('china-hsr-atlas-data-version', DATA_VERSION)).catch(() => {})
+      : Promise.resolve();
+
+    clearStale.then(() =>
+      Promise.all([
+        loadDatasetFromIdb<HsrLinesGeoJSON>('lines'),
+        loadDatasetFromIdb<HsrStationsGeoJSON>('stations'),
+      ])
+    ).then(async ([savedLines, savedStations]) => {
       if (!active) return;
       if (savedLines && savedStations) {
         setLines(savedLines);
         setStations(savedStations);
         setIsCustomDataset(true);
+        setHasCustomStations(true);
         setLoadingNational(false);
         return;
       }
@@ -153,6 +163,7 @@ export default function App() {
         if (loadedLines) setLines(loadedLines);
         if (loadedStations) setStations(loadedStations);
         if (savedLines || savedStations) setIsCustomDataset(true);
+        if (savedStations) setHasCustomStations(true);
       } catch (err) {
         console.warn('[Atlas] Fallback to built-in core dataset:', err);
       } finally {
@@ -352,18 +363,27 @@ export default function App() {
     [showToast]
   );
 
-  // Lazy-load county/along-line stations only when user zooms deeply (Zoom >= 7.5)
+  // Lazy-load county/along-line stations (never blocked by line-only edits/proposals!)
   const detailLoadedRef = useRef(false);
   const handleRequestDetailStations = useCallback(() => {
-    if (detailLoadedRef.current || isCustomDataset) return;
+    if (detailLoadedRef.current || hasCustomStations) return;
     detailLoadedRef.current = true;
     fetch('/data/china-stations-detail.geojson')
       .then((r) => (r.ok ? r.json() : null))
       .then((fc: HsrStationsGeoJSON | null) => {
         if (fc) setDetailStations(fc);
       })
-      .catch(() => {});
-  }, [isCustomDataset]);
+      .catch(() => {
+        detailLoadedRef.current = false;
+      });
+  }, [hasCustomStations]);
+
+  // Also silently pre-warm detail stations shortly after initial render so line drawers always list every station
+  useEffect(() => {
+    if (loadingNational || hasCustomStations || detailLoadedRef.current) return;
+    const t = window.setTimeout(() => handleRequestDetailStations(), 900);
+    return () => window.clearTimeout(t);
+  }, [loadingNational, hasCustomStations, handleRequestDetailStations]);
 
   const combinedStations = useMemo<HsrStationsGeoJSON>(() => {
     if (!detailStations) return stations;
@@ -462,7 +482,9 @@ export default function App() {
 
   const handleReplaceStations = (next: HsrStationsGeoJSON) => {
     setStations(next);
+    setDetailStations(null);
     setIsCustomDataset(true);
+    setHasCustomStations(true);
     setSelectedStationId(null);
     void saveDatasetToIdb('stations', next);
     showToast(`已载入自定义车站数据集（${next.features.length} 座）`);
@@ -485,6 +507,8 @@ export default function App() {
 
   const handleResetBuiltin = () => {
     setIsCustomDataset(false);
+    setHasCustomStations(false);
+    detailLoadedRef.current = false;
     setSelectedLineId(null);
     setSelectedStationId(null);
     void clearAllDatasetsFromIdb();

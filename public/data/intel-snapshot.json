@@ -1,7 +1,85 @@
 {
-  "last_synced_at": "2026-12-27T06:25:42.778Z",
-  "total_fetched": 29,
+  "last_synced_at": "2026-12-27T09:36:26.823Z",
+  "total_fetched": 30,
   "news": [
+    {
+      "id": "8d51c5f91dea",
+      "title": "京沪高铁首次开通直达列车",
+      "summary": "据央视新闻，12月28日零时起，全国铁路实施2027年一季度列车运行图。京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。12月28日9时20分，G14次复兴号智能动车组将从上海虹桥站始发，中途一站不停，直达北京南站，全程4小时08分。",
+      "source": "第一财经",
+      "url": "https://finance.eastmoney.com/a/202612273965228760.html",
+      "published_at": "2026-12-27 16:25:31",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-2-c20ht",
+        "cn-b-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "d7eb9e1b6f4b",
+      "title": "明起上海北京更快了 京沪高铁一站直达",
+      "summary": "21财经12月27日电，12月28日零时起，全国铁路实施2027年一季度列车运行图。京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。12月28日9时20分，G14次复兴号智能动车组将从上海虹桥站始发，中途一站不停，直达北京南站，全程4小时08分。",
+      "source": "21财经",
+      "url": "https://finance.eastmoney.com/a/202612273965234412.html",
+      "published_at": "2026-12-27 16:21:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-2-c20ht",
+        "cn-b-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "f263c97818fd",
+      "title": "明天起京沪高铁一站直达，1318公里中途不停",
+      "summary": "据中国铁路消息，12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。 　　作为全国最繁忙的高铁干线之一，全长1318公里的京沪高铁如同一条“黄金通道”，串联京津冀与长三角两大核心经济圈，加速了人才",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612273965233648.html",
+      "published_at": "2026-12-27 16:18:05",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-2-c20ht",
+        "cn-b-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "feac8347cf59",
+      "title": "元旦假期广深港高铁跨境客流将超93万人次",
+      "summary": "人民财讯12月27日电，据“深圳发布”，随着元旦节假期临近，深港两地跨境出行需求显著攀升。据深圳铁路消息，元旦节期间（2027年1月1日至3日），广深港高铁预计运送跨境客流达93.1万人次，其中香港西九龙站往内地方向客流预计45.1万人次，内地往香港西九龙站方向客流预计48万人次。",
+      "source": "证券时报网",
+      "url": "https://finance.eastmoney.com/a/202612273965237536.html",
+      "published_at": "2026-12-27 15:01:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2027-01-01",
+      "matched_line_ids": [
+        "cn-3s-10246qj"
+      ],
+      "matched_line_names": [
+        "广深港高速线"
+      ],
+      "ai_summary": null
+    },
     {
       "id": "f9cf9d997ac8",
       "title": "京沪高铁将首次启用直达列车！全程4小时8分",
@@ -13,8 +91,8 @@
       "confidence": 68,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-a-c20ht",
-        "cn-f-adw0rr"
+        "cn-2-c20ht",
+        "cn-b-adw0rr"
       ],
       "matched_line_names": [
         "京沪线",
@@ -33,7 +111,7 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-uc-ftxcce"
+        "cn-vc-ftxcce"
       ],
       "matched_line_names": [
         "济滨高速线"
@@ -51,7 +129,7 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-ou-1nx2drb"
+        "cn-q9-1nx2drb"
       ],
       "matched_line_names": [
         "包银高速线"
@@ -97,7 +175,7 @@
       "confidence": 76,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-kl-cxox0"
+        "cn-2c-cxox0"
       ],
       "matched_line_names": [
         "南防线"
@@ -143,7 +221,7 @@
       "confidence": 92,
       "extracted_date": "2026-12-28",
       "matched_line_ids": [
-        "cn-4i-1ekh6ei"
+        "cn-8k-1ekh6ei"
       ],
       "matched_line_names": [
         "衡港高速线"
@@ -161,7 +239,7 @@
       "confidence": 92,
       "extracted_date": "2026-12-28",
       "matched_line_ids": [
-        "cn-4i-1ekh6ei"
+        "cn-8k-1ekh6ei"
       ],
       "matched_line_names": [
         "衡港高速线"
@@ -197,7 +275,7 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-s8-1kzx7in"
+        "cn-2e-1kzx7in"
       ],
       "matched_line_names": [
         "南珠高速线"
@@ -215,7 +293,7 @@
       "confidence": 68,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-43-ev4p5"
+        "cn-85-ev4p5"
       ],
       "matched_line_names": [
         "成昆线"
@@ -251,24 +329,6 @@
       "ai_summary": null
     },
     {
-      "id": "3496ea9adb73",
-      "title": "济滨高铁正式建成通车 遥墙机场站成为山东省最大的地下高铁站",
-      "summary": "12月26日，济滨高铁正式开通运营。济滨高铁是山东推进省会经济圈一体化的重要交通支撑，也是山东半岛城市群构建现代化高铁网络的重要组成部分。 　　鲁南高铁公司济南指挥部支部书记、副指挥长刘庆岭在接受采访时说，线路从济南东站出发，向北途经济南市历城、下穿遥墙机场，经过章丘，跨越黄河之后",
-      "source": "大众网",
-      "url": "https://finance.eastmoney.com/a/202612263965152163.html",
-      "published_at": "2026-12-26 15:32:00",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-uc-ftxcce"
-      ],
-      "matched_line_names": [
-        "济滨高速线"
-      ],
-      "ai_summary": null
-    },
-    {
       "id": "4b2ad8269acf",
       "title": "济滨高铁开通运营 山东高铁运营里程超3500公里",
       "summary": "据山东省交通运输厅消息，12月26日上午，济滨高铁正式开通运营，山东省高铁运营里程突破3500公里。济滨高铁是连接济南与滨州的高铁通道，正线全长145.3公里，途经济南、滨州2市7个县区，设济南东、遥墙机场、济阳、商河、惠民、滨州6座车站。济滨高铁的开通运营，结束了滨州市主城区不通高铁的历史",
@@ -279,46 +339,10 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-uc-ftxcce"
+        "cn-vc-ftxcce"
       ],
       "matched_line_names": [
         "济滨高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "aa1cfe5e1e5d",
-      "title": "合武高铁安徽段首个标段实现贯通",
-      "summary": "据安徽商报消息，12月26日，记者从中铁大桥局获悉，由该局承建的合武高铁安徽段站前二标圆满完成全部715榀箱梁架设任务，成为合武高铁安徽段首个实现全标段贯通的标段。 　　新建合肥至武汉高铁是国家“八纵八横”高速铁路网沿江通道的重要组成部分。线路全长约360.6公里，设计时速350公里",
-      "source": "人民财讯",
-      "url": "https://finance.eastmoney.com/a/202612263965101855.html",
-      "published_at": "2026-12-26 14:57:31",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "huyurong-hewu"
-      ],
-      "matched_line_names": [
-        "沪渝蓉沿江高铁·合武段（合肥—武汉）"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "27508bb8b6b3",
-      "title": "广西最大侨乡玉林市容县通高铁",
-      "summary": "中新社广西玉林12月26日电 (记者蒋雪林)　南宁至珠海高铁(简称“南珠高铁”)玉林北至岑溪东段26日开通运营，容县南站、岑溪东站同步建成投用，广西南宁至玉林市容县、梧州岑溪市实现高铁直达。 　　容县是广西最大侨乡，旅居海外的华侨、华人和港澳台同胞有150余万人，分布在世界40余个国家和地区",
-      "source": "中国新闻网",
-      "url": "https://finance.eastmoney.com/a/202612263965172971.html",
-      "published_at": "2026-12-26 14:47:22",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-s8-1kzx7in"
-      ],
-      "matched_line_names": [
-        "南珠高速线"
       ],
       "ai_summary": null
     },
@@ -333,7 +357,7 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-uc-ftxcce"
+        "cn-vc-ftxcce"
       ],
       "matched_line_names": [
         "济滨高速线"
@@ -467,7 +491,7 @@
       "confidence": 60,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-pu-1ixeuca"
+        "cn-r9-1ixeuca"
       ],
       "matched_line_names": [
         "西渝高速线"
@@ -481,7 +505,7 @@
       "date_label": "2026-12-28",
       "sort_key": "2026-12-28",
       "title": "衡水至黄骅港高铁12月28日开通运营",
-      "line_id": "cn-4i-1ekh6ei",
+      "line_id": "cn-8k-1ekh6ei",
       "line_name": "衡港高速线",
       "stage_tag": "即将开通",
       "service_type": "passenger_hsr",
@@ -494,7 +518,7 @@
       "date_label": "2026-12-28",
       "sort_key": "2026-12-28",
       "title": "京津冀协同发展注入新动能，衡水至黄骅港高铁12月28日开通运营",
-      "line_id": "cn-4i-1ekh6ei",
+      "line_id": "cn-8k-1ekh6ei",
       "line_name": "衡港高速线",
       "stage_tag": "即将开通",
       "service_type": "passenger_hsr",
@@ -503,16 +527,16 @@
       "source_url": "https://finance.eastmoney.com/a/202612263965133887.html"
     },
     {
-      "id": "ms-line-cn-4i-1ekh6ei",
+      "id": "ms-line-cn-8k-1ekh6ei",
       "date_label": "2026 年预计开通",
       "sort_key": "2026-12-31",
-      "title": "衡港高速线（250km/h · 222km）",
-      "line_id": "cn-4i-1ekh6ei",
+      "title": "衡港高速线（250km/h · 224km）",
+      "line_id": "cn-8k-1ekh6ei",
       "line_name": "衡港高速线",
       "stage_tag": "联调联试",
       "service_type": "passenger_hsr",
       "design_speed": 250,
-      "summary": "衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，全线设11座车站，定于2026年12月28日正式开通运营。",
+      "summary": "衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，定于2026年12月28日正式开通运营。",
       "source_url": "https://data.humdata.org/dataset/hotosm_chn_railways"
     },
     {
@@ -751,6 +775,26 @@
     }
   ],
   "proposals": [
+    {
+      "id": "prop-cn-8k-1ekh6ei-operational",
+      "created_at": "2026-12-27T09:36:26.823Z",
+      "status": "pending",
+      "proposal_type": "stage_upgrade",
+      "line_id": "cn-8k-1ekh6ei",
+      "line_name": "衡港高速线",
+      "current_status": "under_construction",
+      "current_sub_stage": "joint_testing",
+      "proposed_status": "operational",
+      "proposed_sub_stage": "operational",
+      "proposed_open_year": 2026,
+      "proposed_note": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
+      "confidence": 92,
+      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（衡水至黄骅港高铁12月28日开通运营）",
+      "evidence_title": "衡水至黄骅港高铁12月28日开通运营",
+      "evidence_source": "每日经济新闻",
+      "evidence_url": "https://finance.eastmoney.com/a/202612263965133981.html",
+      "evidence_date": "2026-12-26 21:56:35"
+    },
     {
       "id": "prop-cn-4i-1ekh6ei-operational",
       "created_at": "2026-12-27T06:24:15.659Z",
