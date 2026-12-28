@@ -623,13 +623,17 @@ async function runLiveSync() {
       }
     }
 
-    // Prune stale false-positive anniversary / noise / generic policy proposals from previous cached state
+    // Prune stale false-positive anniversary / noise / generic policy / already-operational proposals
+    const operationalLineNames = new Set(
+      railFc.features.filter((f) => f.properties?.status === 'operational').map((f) => f.properties.name)
+    );
     state.proposals = state.proposals.filter(
       (p) =>
         !ANNIVERSARY_RE.test(p.evidence_title || '') &&
         !ANNIVERSARY_RE.test(p.line_name || '') &&
         !NOISE_EXCLUDE_RE.test(p.evidence_title || '') &&
-        !(p.proposal_type === 'new_line_alert' && /^(年|个|全国|国家|全省|我省)/.test(p.line_name || ''))
+        !(p.proposal_type === 'new_line_alert' && /^(年|个|全国|国家|全省|我省)/.test(p.line_name || '')) &&
+        !(p.status === 'pending' && p.proposed_status === 'operational' && operationalLineNames.has(p.line_name))
     );
 
     // Generate or merge Update Proposals without duplicating existing pending/dismissed ones

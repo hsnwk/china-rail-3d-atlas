@@ -1,5 +1,5 @@
 {
-  "last_synced_at": "2026-12-28T13:43:42.448Z",
+  "last_synced_at": "2026-12-28T13:44:38.650Z",
   "total_fetched": 36,
   "news": [
     {
@@ -845,46 +845,6 @@
     }
   ],
   "proposals": [
-    {
-      "id": "prop-cn-8k-1ekh6ei-operational",
-      "created_at": "2026-12-27T09:36:26.823Z",
-      "status": "pending",
-      "proposal_type": "stage_upgrade",
-      "line_id": "cn-8k-1ekh6ei",
-      "line_name": "衡港高速线",
-      "current_status": "under_construction",
-      "current_sub_stage": "joint_testing",
-      "proposed_status": "operational",
-      "proposed_sub_stage": "operational",
-      "proposed_open_year": 2026,
-      "proposed_note": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
-      "confidence": 92,
-      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（衡水至黄骅港高铁12月28日开通运营）",
-      "evidence_title": "衡水至黄骅港高铁12月28日开通运营",
-      "evidence_source": "每日经济新闻",
-      "evidence_url": "https://finance.eastmoney.com/a/202612263965133981.html",
-      "evidence_date": "2026-12-26 21:56:35"
-    },
-    {
-      "id": "prop-cn-4i-1ekh6ei-operational",
-      "created_at": "2026-12-27T06:24:15.659Z",
-      "status": "pending",
-      "proposal_type": "stage_upgrade",
-      "line_id": "cn-4i-1ekh6ei",
-      "line_name": "衡港高速线",
-      "current_status": "under_construction",
-      "current_sub_stage": "joint_testing",
-      "proposed_status": "operational",
-      "proposed_sub_stage": "operational",
-      "proposed_open_year": 2026,
-      "proposed_note": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
-      "confidence": 92,
-      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（衡水至黄骅港高铁12月28日开通运营）",
-      "evidence_title": "衡水至黄骅港高铁12月28日开通运营",
-      "evidence_source": "每日经济新闻",
-      "evidence_url": "https://finance.eastmoney.com/a/202612263965133981.html",
-      "evidence_date": "2026-12-26 21:56:35"
-    },
     {
       "id": "alert-636f56275cb4",
       "created_at": "2026-12-25T11:14:57.765Z",
