@@ -21,46 +21,61 @@ const ANNIVERSARY_RE =
   /(周年|满月|开通运营\s*\d+\s*年|通车\s*\d+\s*年|运营\s*\d+\s*周年|累计发送旅客)/;
 
 const LINE_KEYWORDS = [
-  { id: 'cn-uc-ftxcce', name: '济滨高速线', re: /济滨高铁|济滨高速|津潍高铁济南联络线/ },
-  { id: 'cn-s8-1kzx7in', name: '南珠高速线', re: /南珠高铁|南珠高速|玉林北至岑溪东|玉岑铁路/ },
-  { id: 'cn-4i-1ekh6ei', name: '衡港高速线', re: /衡港高铁|衡水至黄骅港|衡港高速/ },
-  { id: 'cn-3j-l98rwa', name: '淮蚌高速线', re: /淮蚌高铁|淮蚌高速/ },
-  { id: 'cn-1d-n7wnmy', name: '淮阜高速线', re: /淮阜高铁|淮阜高速/ },
-  { id: 'cn-pj-w1utla', name: '巢马高速线', re: /巢马高铁|巢马城际/ },
-  { id: 'xiongshang-hsr', name: '雄商高速铁路（雄安—商丘）', re: /雄商高铁|雄商高速|雄安新区至商丘/ },
-  { id: 'xishi-hsr', name: '西十高速铁路（西安—十堰）', re: /西十高铁|西十高速|西安至十堰/ },
-  { id: 'cn-gz-sw3bq4', name: '广湛高速线', re: /广湛高铁|广湛高速|广州至湛江/ },
-  { id: 'cn-ou-1nx2drb', name: '包银高速线', re: /包银高铁|包银高速|包头至银川/ },
-  { id: 'chengyu-middle', name: '成渝中线高速铁路（400 预留试验段）', re: /成渝中线/ },
-  { id: 'yukun-yungui', name: '渝昆高铁·云贵段（宜宾—昆明南）', re: /渝昆高铁|渝昆高速/ },
-  { id: 'huyurong-beiyanjiang', name: '沪渝蓉沿江高铁·北沿江段（上海—南京—合肥）', re: /北沿江高铁|沪渝蓉.*北沿江|沪渝蓉.*沪宁|崇太长江隧道/ },
-  { id: 'huyurong-hewu', name: '沪渝蓉沿江高铁·合武段（合肥—武汉）', re: /合武高铁|沪渝蓉.*合武/ },
-  { id: 'huyurong-yifu', name: '沪渝蓉沿江高铁·宜涪段（宜昌—恩施—涪陵—重庆东）', re: /宜涪高铁|沪渝蓉.*宜涪/ },
-  { id: 'chengdawan-hsr', name: '成达万高速铁路（成都—达州南—万州北）', re: /成达万/ },
-  { id: 'xiyu-hsr', name: '西渝高速铁路·正线（西安东—安康西—达州南—重庆西）', re: /西渝高铁|西康高铁|康渝高铁/ },
-  { id: 'xiyu-wanzhou-branch', name: '西渝高速铁路·万州支线（樊哙—开州—万州北）', re: /西渝.*万州|樊哙.*万州|开州站/ },
-  { id: 'jinwei-weisu-hsr', name: '京沪二通道·津潍及潍宿高铁', re: /津潍高铁|潍宿高铁|京沪二通道/ },
-  { id: 'tongsujiayong-hsr', name: '通苏嘉甬高速铁路（南通—苏州—嘉兴—宁波）', re: /通苏嘉甬/ },
-  { id: 'yanyu-hsr', name: '延榆高速铁路（延安—榆林）', re: /延榆高铁|延榆鄂/ },
-  { id: 'sichuan-tibet-yalin', name: '川藏铁路·雅林段（雅安—林芝）', re: /川藏铁路/ },
-  { id: 'huangbai-mixed', name: '黄百铁路（黄桶—百色·西部陆海新通道西线）', re: /黄百铁路/ },
-  { id: 'luoruo-freight', name: '罗布泊至若羌铁路（新疆环塔货运干线）', re: /罗若铁路|罗布泊至若羌/ },
-  { id: 'ruimei-mixed', name: '瑞梅铁路（瑞金—梅州）', re: /瑞梅铁路/ },
-  { id: 'jinghu-hsr', name: '京沪高速铁路', re: /京沪高铁|京沪高速/ },
+  { id: 'cn-vf-ftxcce', name: '济滨高速线', speed: 350, re: /济滨高铁|济滨高速|津潍高铁济南联络线/ },
+  { id: 'cn-3u-1kzx7in', name: '南珠高速线', speed: 350, re: /南珠高铁|南珠高速|玉林北至岑溪东|玉岑铁路/ },
+  { id: 'cn-9g-1ekh6ei', name: '衡港高速线', speed: 250, re: /衡港高铁|衡水至黄骅港|衡港高速/ },
+  { id: 'cn-64-ma56p', name: '银巴线', speed: 200, re: /银巴铁路|银巴高铁|银巴线|银川至巴彦浩特/ },
+  { id: 'cn-1v-l98rwa', name: '淮蚌高速线', speed: 350, re: /淮蚌高铁|淮蚌高速/ },
+  { id: 'cn-6w-n7wnmy', name: '淮阜高速线', speed: 350, re: /淮阜高铁|淮阜高速/ },
+  { id: 'cn-r4-w1utla', name: '巢马高速线', speed: 350, re: /巢马高铁|巢马城际/ },
+  { id: 'xiongshang-hsr', name: '雄商高速铁路（雄安—商丘）', speed: 350, re: /雄商高铁|雄商高速|雄安新区至商丘/ },
+  { id: 'xishi-hsr', name: '西十高速铁路（西安—十堰）', speed: 350, re: /西十高铁|西十高速|西安至十堰/ },
+  { id: 'cn-4l-sw3bq4', name: '广湛高速线', speed: 350, re: /广湛高铁|广湛高速|广州至湛江/ },
+  { id: 'cn-qf-1nx2drb', name: '包银高速线', speed: 250, re: /包银高铁|包银高速|包头至银川/ },
+  { id: 'cn-f7-1mh0b9a', name: '包西高速线', speed: 350, re: /西延高铁|包西高速/ },
+  { id: 'cn-7d-1m9i840', name: '沪渝蓉高速线（武宜段）', speed: 350, re: /武宜高铁|沪渝蓉.*武宜/ },
+  { id: 'cn-rf-1ixeuca', name: '西渝高速线', speed: 350, re: /西康高铁|西渝.*西康/ },
+  { id: 'chengyu-middle', name: '成渝中线高速铁路（400 预留试验段）', speed: 400, re: /成渝中线/ },
+  { id: 'yukun-yungui', name: '渝昆高铁·云贵段（宜宾—昆明南）', speed: 350, re: /渝昆高铁|渝昆高速/ },
+  { id: 'huyurong-beiyanjiang', name: '沪渝蓉沿江高铁·北沿江段（上海—南京—合肥）', speed: 350, re: /北沿江高铁|沪渝蓉.*北沿江|沪渝蓉.*沪宁|崇太长江隧道/ },
+  { id: 'huyurong-hewu', name: '沪渝蓉沿江高铁·合武段（合肥—武汉）', speed: 350, re: /合武高铁|沪渝蓉.*合武/ },
+  { id: 'huyurong-yifu', name: '沪渝蓉沿江高铁·宜涪段（宜昌—恩施—涪陵—重庆东）', speed: 350, re: /宜涪高铁|沪渝蓉.*宜涪/ },
+  { id: 'chengdawan-hsr', name: '成达万高速铁路（成都—达州南—万州北）', speed: 350, re: /成达万/ },
+  { id: 'xiyu-hsr', name: '西渝高速铁路·康渝段正线（安康西—达州南—重庆西）', speed: 350, re: /西渝高铁|康渝高铁/ },
+  { id: 'xiyu-wanzhou-branch', name: '西渝高速铁路·万州支线（樊哙—开州—万州北）', speed: 350, re: /西渝.*万州|樊哙.*万州|开州站/ },
+  { id: 'jinwei-weisu-hsr', name: '京沪二通道·津潍及潍宿高铁', speed: 350, re: /津潍高铁|潍宿高铁|京沪二通道/ },
+  { id: 'tongsujiayong-hsr', name: '通苏嘉甬高速铁路（南通—苏州—嘉兴—宁波）', speed: 350, re: /通苏嘉甬/ },
+  { id: 'yanyu-hsr', name: '延榆高速铁路（延安—榆林）', speed: 350, re: /延榆高铁|延榆鄂/ },
+  { id: 'sichuan-tibet-yalin', name: '川藏铁路·雅林段（雅安—林芝）', speed: 200, re: /川藏铁路/ },
+  { id: 'huangbai-mixed', name: '黄百铁路（黄桶—百色·西部陆海新通道西线）', speed: 160, re: /黄百铁路/ },
+  { id: 'luoruo-freight', name: '罗布泊至若羌铁路（新疆环塔货运干线）', speed: 120, re: /罗若铁路|罗布泊至若羌/ },
+  { id: 'ruimei-mixed', name: '瑞梅铁路（瑞金—梅州）', speed: 160, re: /瑞梅铁路/ },
 ];
 
 const FALLBACK_MILESTONES = [
   {
+    id: 'ms-yinba',
+    date_label: '2026-12-28',
+    sort_key: '2026-12-28',
+    title: '银川至巴彦浩特铁路（银巴线）正式开通运营',
+    line_id: 'cn-64-ma56p',
+    line_name: '银巴线',
+    stage_tag: '已开通',
+    service_type: 'passenger_hsr',
+    design_speed: 200,
+    summary: '全长111公里，设计时速200km/h客运单线，内蒙古阿拉善盟正式接入全国高铁网。',
+  },
+  {
     id: 'ms-henggang',
     date_label: '2026-12-28',
     sort_key: '2026-12-28',
-    title: '衡水至黄骅港高速铁路（衡港高铁）正式开通运营',
-    line_id: 'cn-4i-1ekh6ei',
+    title: '衡水至黄骅港高速铁路（衡港高速线）正式开通运营',
+    line_id: 'cn-9g-1ekh6ei',
     line_name: '衡港高速线',
-    stage_tag: '即将开通',
+    stage_tag: '已开通',
     service_type: 'passenger_hsr',
     design_speed: 250,
-    summary: '正线全长224公里，设计时速250km/h，全线设11座车站，武邑、阜城、泊头、黄骅迈入高铁时代。',
+    summary: '正线全长224公里，设计时速250km/h，武邑、阜城、泊头、黄骅迈入高铁时代。',
   },
   {
     id: 'ms-chengyu-mid',
@@ -252,7 +267,9 @@ export async function buildEdgeIntelPayload(requestUrl) {
       seenTitles.add(title);
 
       const category = classifyNews(title, summary);
-      const matched = LINE_KEYWORDS.filter((lk) => lk.re.test(`${title} ${summary}`));
+      // Match title first so body mentions like "包银高铁支线工程" don't hijack a distinct line in title!
+      const titleMatched = LINE_KEYWORDS.filter((lk) => lk.re.test(title));
+      const matched = titleMatched.length > 0 ? titleMatched : LINE_KEYWORDS.filter((lk) => lk.re.test(summary));
       const extractedDate = extractDate(title, summary);
 
       liveNews.push({
@@ -295,34 +312,42 @@ export async function buildEdgeIntelPayload(requestUrl) {
 
   mergedNews.sort((a, b) => String(b.published_at).localeCompare(String(a.published_at)));
 
-  // Build valid milestones matching EngineeringMilestone schema
+  // Build valid milestones matching EngineeringMilestone schema (with dynamic 已开通 vs 即将开通 & event dedup)
+  const todayBj = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
   const baseMilestones =
     Array.isArray(snapshot?.milestones) && snapshot.milestones.length > 0
       ? snapshot.milestones.filter((m) => m && m.date_label && m.service_type)
       : FALLBACK_MILESTONES;
 
-  const existingMsTitles = new Set(baseMilestones.map((m) => m.title));
+  const existingMsKeys = new Set(
+    baseMilestones.map((m) => `${m.date_label}::${m.line_id || m.title.slice(0, 10)}`)
+  );
   const liveMilestones = [];
-  const stageMap = {
-    opened: '即将开通',
-    joint_testing: '联调联试',
-    construction: '在建节点',
-    approved: '前期批复',
-  };
   for (const n of liveNews) {
-    if (!n.extracted_date || existingMsTitles.has(n.title)) continue;
+    if (!n.extracted_date) continue;
     if (!['opened', 'joint_testing', 'construction', 'approved'].includes(n.category)) continue;
-    existingMsTitles.add(n.title);
+    const primaryLineId = n.matched_line_ids[0] ?? null;
+    const dedupKey = `${n.extracted_date}::${primaryLineId || n.title.slice(0, 10)}`;
+    if (existingMsKeys.has(dedupKey)) continue;
+    existingMsKeys.add(dedupKey);
+    const isOpened = n.category === 'opened' && n.extracted_date <= todayBj;
+    const stageMap = {
+      opened: isOpened ? '已开通' : '即将开通',
+      joint_testing: '联调联试',
+      construction: '在建节点',
+      approved: '前期批复',
+    };
+    const kwMeta = LINE_KEYWORDS.find((lk) => lk.id === primaryLineId);
     liveMilestones.push({
       id: `ms-live-${n.id}`,
       date_label: n.extracted_date,
       sort_key: n.extracted_date,
       title: n.title,
-      line_id: n.matched_line_ids[0] ?? null,
+      line_id: primaryLineId,
       line_name: n.matched_line_names[0] ?? '全国铁路新动态',
       stage_tag: stageMap[n.category] || '新线快讯',
       service_type: 'passenger_hsr',
-      design_speed: 350,
+      design_speed: kwMeta?.speed || 350,
       summary: n.summary,
       source_url: n.url,
     });

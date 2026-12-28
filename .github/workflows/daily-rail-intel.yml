@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "china-rail-atlas-bot"
           git config user.email "bot@china-rail-atlas.local"
-          git add public/data/intel-snapshot.json public/data/china-rail-full.geojson
+          git add public/data/intel-snapshot.json public/data/china-rail-full.geojson public/data/china-stations-core.geojson public/data/china-stations-detail.geojson
           if git diff --cached --quiet; then
             echo "No railway intelligence changes detected today."
           else

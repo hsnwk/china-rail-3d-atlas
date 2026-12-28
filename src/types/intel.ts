@@ -30,7 +30,7 @@ export interface EngineeringMilestone {
   title: string;
   line_id: string | null;
   line_name: string;
-  stage_tag: '即将开通' | '联调联试' | '在建节点' | '前期批复' | '远期规划' | '新线快讯';
+  stage_tag: '已开通' | '即将开通' | '联调联试' | '在建节点' | '前期批复' | '远期规划' | '新线快讯';
   service_type: ServiceType;
   design_speed: SpeedTier;
   summary: string;

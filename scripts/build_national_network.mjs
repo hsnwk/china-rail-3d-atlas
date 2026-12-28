@@ -82,7 +82,15 @@ const KNOWN_LINES = [
   { re: /^京包客专/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2016, open: 2019, bt: 55.0, notes: '京兰通道核心高铁干线（北京北—清河—张家口—乌兰察布—呼和浩特东—包头），其中京张段（174km）按 350km/h 智能化高标运营，张呼及呼包段按 250km/h 运营。' },
   { re: /^济滨高速|^济滨高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿海通道', '京沪通道'], start: 2022, open: 2026, bt: 86.0, km: 145, notes: '新建天津至潍坊高铁济南联络线（济滨高铁），2026年12月26日正式开通运营，设济南东、遥墙机场、济阳、商河、惠民、滨州6站。' },
   { re: /^南珠高速|^南珠高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['广昆通道'], start: 2019, open: 2026, bt: 82.0, notes: '南宁至珠海高速铁路（南珠高铁），南玉段已开通，玉林北至岑溪东段于2026年12月26日开通运营（设计时速350km/h）。' },
-  { re: /^衡港高速|^衡港高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京沪通道'], start: 2022, open: 2026, bt: 84.0, km: 224, notes: '衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，定于2026年12月28日正式开通运营。' },
+  { re: /^衡港高速|^衡港高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京沪通道'], start: 2022, open: 2026, bt: 84.0, km: 224, notes: '衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，已于2026年12月28日正式开通运营。' },
+  { re: /^银巴线$|^银巴铁路/, speed: 200, op: 200, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2022, open: 2026, bt: 38.0, km: 111, notes: '包银高铁银巴支线（银川至巴彦浩特铁路），国内首条时速200公里客运单线铁路，全长111公里，设银川、巴润别立、巴彦浩特3站，已于2026年12月28日正式开通运营。' },
+  { re: /^金建高速|^金建高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['沪昆通道'], start: 2020, open: 2026, bt: 78.0, km: 45, notes: '金华至建德高速铁路兰溪东至建德段，设计时速250km/h，已于2026年2月14日开通运营。' },
+  { re: /^哈伊高速|^哈伊高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京哈—京港澳通道'], start: 2021, open: 2026, bt: 68.0, km: 300, notes: '我国在建纬度最高、全线所处地区全年温差最大的高寒高铁，设计时速250km/h，已于2026年9月28日开通运营。' },
+  { re: /^杭衢高速|^杭衢高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沪昆通道'], start: 2020, open: 2025, bt: 83.0, km: 131, notes: '杭州至衢州高速铁路，设计时速350km/h，已于2025年12月26日开通运营。' },
+  { re: /^包西高速/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['包（银）海通道'], start: 2021, open: 2025, bt: 91.0, km: 299, notes: '西安至延安高速铁路（西延高铁 / 包西高速线），陕北革命老区首条350km/h高铁，已于2025年12月26日开通运营。' },
+  { re: /^宜兴高速|^宜兴高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿江通道'], start: 2020, open: 2026, bt: 95.0, km: 102, notes: '宜昌至兴山高速铁路，连接沪渝蓉沿江高铁与郑渝高铁，设计时速350km/h，已于2026年9月28日开通运营。' },
+  { re: /^西渝高速线$/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['包（银）海通道', '京昆通道'], start: 2021, open: 2026, bt: 94.0, km: 171, notes: '西渝高速铁路西安至安康段（西康高铁），穿越秦岭，设计时速350km/h，已于2026年9月28日开通运营。' },
+  { re: /^沪渝蓉高速线/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿江通道'], start: 2021, open: 2025, bt: 84.5, notes: '沪渝蓉沿江高铁武汉至宜昌段（武宜高铁），全长314公里，设计时速350km/h，已于2025年12月26日开通运营。' },
   { re: /^广湛高速|^广湛高铁/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿海通道'], start: 2019, open: 2025, bt: 78.1, km: 401, notes: '广湛高速铁路于2025年12月22日建成通车，2026年1月引入广州站并与广汕、汕汕高铁跨线贯通。' },
   { re: /^包银高速|^包银高铁/, speed: 250, op: 250, svc: 'passenger_hsr', corridors: ['京兰通道'], start: 2018, open: 2025, bt: 54.0, km: 519, notes: '包银高速铁路（包头至银川）于2025年12月23日全线贯通运营，设计时速250km/h；其支线银巴铁路定于2026年12月28日开通运营。' },
   { re: /^淮蚌高速|^淮阜高速|^巢马高速/, speed: 350, op: 350, svc: 'passenger_hsr', corridors: ['沿江通道', '京港（台）通道'], start: 2021, open: 2026, bt: 85.0 },
@@ -218,12 +226,12 @@ function normalizeName(raw) {
       ''
     )
     .trim();
-  // Unify known OSM alias duplicates (e.g. 京广铁路 -> 京广线, 盘营高铁 -> 盘营高速线, 准东铁路 -> 准东线)
-  if (/^(京广|红会|靖神|包白|准东)铁路$/.test(s)) s = s.replace(/铁路$/, '线');
+  // Unify known OSM alias duplicates & universal suffix variants
   if (s === '京沪') s = '京沪线';
   if (s === '京沪高速线' || s === '京沪高速铁路') s = '京沪高铁';
-  if (s === '盘营高铁') s = '盘营高速线';
   if (s === '若和线') s = '和若线';
+  if (/城际铁路$/.test(s)) s = s.replace(/城际铁路$/, '城际线');
+  if (s !== '京沪高铁' && /(高铁|高速铁路)$/.test(s)) s = s.replace(/(高铁|高速铁路)$/, '高速线');
   if (s.length <= 1) return raw.trim();
   return s;
 }
@@ -626,7 +634,7 @@ const CURATED_FUTURE_LINES = [
   },
   {
     line_id: 'xiyu-hsr',
-    name: '西渝高速铁路·正线（西安东—安康西—达州南—重庆西）',
+    name: '西渝高速铁路·康渝段正线（安康西—达州南—重庆西）',
     parent_line_id: 'xiyu-hsr',
     parent_line_name: '西渝高速铁路',
     corridors: ['包（银）海通道', '京昆通道'],
@@ -635,15 +643,12 @@ const CURATED_FUTURE_LINES = [
     service_type: 'passenger_hsr',
     design_speed: 350,
     operating_speed: null,
-    length_km: 649,
+    length_km: 478,
     bridge_tunnel_ratio: 91.5,
     start_year: 2022,
     open_year: 2028,
-    // 真实批复走向：西安东 -> 秦岭 -> 柞水西 -> 镇安西 -> 安康西 -> 城口 -> 樊哙 -> 宣汉南 -> 达州南 -> 大竹 -> 广安东 -> 合川东 -> 北碚南 -> 重庆西
+    // 西康段（西安东—安康西）已于2026年9月28日开通，此处保留在建康渝西线正线：安康西 -> 城口 -> 樊哙 -> 宣汉南 -> 达州南 -> 大竹 -> 广安东 -> 合川东 -> 北碚南 -> 重庆西
     anchors: [
-      [109.1245, 34.1875, 465],
-      [109.115, 33.685, 1120],
-      [109.152, 33.428, 760],
       [108.965, 32.735, 295],
       [108.665, 31.948, 790],
       [108.082, 31.498, 445],
@@ -656,7 +661,6 @@ const CURATED_FUTURE_LINES = [
       [106.4375, 29.5034, 268],
     ],
     explicit_station_ids: [
-      'st-xian-east',
       'st-ankang-west',
       'st-chengkou',
       'st-fankuai',
@@ -668,7 +672,7 @@ const CURATED_FUTURE_LINES = [
       'st-beibei-south',
       'st-chongqing-west',
     ],
-    notes: '穿越秦岭与大巴山腹地的 350km/h 双山脉高桥隧干线（含西康段与康渝西线正线），于樊哙站分岔出万州支线（经开州至万州北）。',
+    notes: '西渝高铁大巴山腹地在建正线（康渝段），北接已开通的西康高铁（安康西），于樊哙站分岔出万州支线（经开州至万州北）。',
   },
   {
     line_id: 'xiyu-wanzhou-branch',
@@ -1058,7 +1062,25 @@ async function run() {
     }
   }
 
-  // Smooth-continuation BFS label propagation: walks across ANY number of unnamed bridges/tunnels (<350m included!)
+  // Unify all remaining "XX铁路" <-> "XX线" synonym pairs (fixes 29+ split trunks like 成昆/青藏/淮南/新长/包神/阜六/太兴)
+  let mergedSynonymCount = 0;
+  for (const [norm, group] of [...lineGroups.entries()]) {
+    if (!norm.endsWith('铁路')) continue;
+    const alt = norm.replace(/铁路$/, '线');
+    if (lineGroups.has(alt)) {
+      const target = lineGroups.get(alt);
+      target.upWays.push(...group.upWays);
+      target.downWays.push(...group.downWays);
+      target.otherWays.push(...group.otherWays);
+      target.rawWayCount += group.rawWayCount;
+      for (const pr of group.provinces) target.provinces.add(pr);
+      lineGroups.delete(norm);
+      mergedSynonymCount++;
+    }
+  }
+  console.log(`[Patch] Merged ${mergedSynonymCount} "XX铁路" -> "XX线" fragmented synonym trunks.`);
+
+  // Smooth-continuation BFS label propagation: walks across unnamed bridges/tunnels (<350m included!)
   // without flooding sharp-angled station yard sidings.
   const adjUnnamed = new Map(); // epKey -> array of unnamed way indices
   for (let i = 0; i < unnamedWays.length; i++) {
@@ -1085,7 +1107,6 @@ async function run() {
   };
   for (const [norm, g] of lineGroups) {
     for (const pts of [...g.upWays, ...g.downWays, ...g.otherWays]) {
-      // Outgoing direction leaving each endpoint
       addEpDir(epKey(pts[0]), norm, pts[1], pts[0]);
       addEpDir(epKey(pts[pts.length - 1]), norm, pts[pts.length - 2], pts[pts.length - 1]);
     }
@@ -1306,6 +1327,8 @@ async function run() {
           displayName = rep[1] > 46 ? '塔韩线（黑龙江）' : '塔韩线（内蒙古）';
         } else if (group.name === '川藏铁路') {
           displayName = rep[0] < 98 ? '川藏铁路·拉林段' : '川藏铁路·成雅段';
+        } else if (group.name === '沪渝蓉高速线') {
+          displayName = rep[0] > 110.5 ? '沪渝蓉高速线（武宜段）' : '沪渝蓉高速线（西段）';
         } else {
           displayName = `${group.name}（${ci === 0 ? '东段' : '西段'}）`;
         }

@@ -1,17 +1,309 @@
 {
-  "last_synced_at": "2026-12-27T23:29:38.092Z",
-  "total_fetched": 31,
+  "last_synced_at": "2026-12-28T13:43:42.448Z",
+  "total_fetched": 36,
   "news": [
     {
-      "id": "5748d672386c",
-      "title": "山东首趟直达香港高铁列车开行",
-      "summary": "12月28日6时56分，G870次列车从青岛站始发前往香港西九龙站，山东省首趟直达香港特别行政区的高铁列车成功开行。 　　G870次（济南西站变更为G871）列车6时56分自青岛站始发，途经济南西、合肥西、南昌西、深圳北等27个车站，串联沿途5省18市，于当日20时10分抵达香港西九龙站",
-      "source": "财联社",
-      "url": "https://finance.eastmoney.com/a/202612283965356540.html",
-      "published_at": "2026-12-28 07:06:23",
+      "id": "5f6f8b90c24d",
+      "title": "衡水至黄骅港高铁开通运营",
+      "summary": "记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，衡水至黄骅港高速铁路（以下简称“衡港高铁”）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　据悉，衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县",
+      "source": "经济参考网",
+      "url": "https://finance.eastmoney.com/a/202612283965913751.html",
+      "published_at": "2026-12-28 19:23:24",
+      "category": "opened",
+      "confidence": 92,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-9g-1ekh6ei"
+      ],
+      "matched_line_names": [
+        "衡港高速线"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "e52f0b1203a2",
+      "title": "全国铁路实行2027年一季度列车运行图",
+      "summary": "记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，12月28日零时起，全国铁路实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。 　　国铁集团运输部相关负责人介绍，在2027年一季度运行图中，原最高运行时速350公里的复兴号动车组列车继续沿用",
+      "source": "经济参考网",
+      "url": "https://finance.eastmoney.com/a/202612283965777494.html",
+      "published_at": "2026-12-28 19:20:40",
       "category": "general",
       "confidence": 68,
       "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "dc69082c09e1",
+      "title": "从“辗转”到“直达”，鲁港高铁直通背后双向联通新机遇",
+      "summary": "12月28日清晨，天色尚暗，G870次列车停靠在青岛站站台，等候首批旅客。 　　6时56分，随着一声汽笛，G870次列车从青岛站发出，一路向南。 　　13小时14分后，它将抵达香港西九龙站。 　　这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。 　　自当天零时起",
+      "source": "海报新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965782140.html",
+      "published_at": "2026-12-28 19:11:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "e8505b4f3669",
+      "title": "京沪高铁开进4小时，哪家航司受冲击最大？",
+      "summary": "界面新闻记者 | 陈怡轩 　　“如果价格差不多，我会更倾向于坐高铁。” 　　12月28日，京沪高铁首次开行一站直达列车，中途一站不停，1318公里仅需4小时8分。搭乘今日G14班次列车的一名旅客向界面新闻表示，车厢几乎满员，约有三成旅客正在办公。 　　G14班次列车9时20分从上海虹桥站始发",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965726748.html",
+      "published_at": "2026-12-28 18:21:41",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "40bb8df562c7",
+      "title": "全国铁路实行新的列车运行图",
+      "summary": "新华财经北京12月28日电（记者叶昊鸣）　记者12月28日从中国国家铁路集团有限公司获悉，全国铁路12月28日零时起实行2027年一季度列车运行图。 　　国铁集团运输部有关负责人介绍，调图后，全国铁路安排图定旅客列车12418列，安排货物列车24068列，旅客列车、货物列车较调图前分别增加",
+      "source": "新华社",
+      "url": "https://finance.eastmoney.com/a/202612283965572026.html",
+      "published_at": "2026-12-28 15:09:21",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "57d7759c5ba6",
+      "title": "全国首发，海辰长时储能柜开启铁路试运，中国储能出海再添新通道",
+      "summary": "12月26日，锂电池储能柜全国铁路试运首发仪式在重庆举行。装载着海辰储能∞Power 6.25MWh 4小时长时储能系统柜的专列，从重庆渝巴物流专用铁路场站鸣笛启程，驶向福建厦门，再转海运发往海外。 　　这是全国首次以整柜形态通过铁路运输储能锂电池，标志着我国大型锂电池储能柜铁路运输实现",
+      "source": "中国能源报",
+      "url": "https://finance.eastmoney.com/a/202612283965564112.html",
+      "published_at": "2026-12-28 14:54:29",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "4e2cb31fba0a",
+      "title": "国内首条时速200公里客运单线铁路今天通车",
+      "summary": "银川至巴彦浩特铁路12月28日正式建成通车，这也是国内首条时速200公里客运单线铁路，为西部地区高质量发展注入新动能。",
+      "source": "财联社",
+      "url": "https://finance.eastmoney.com/a/202612283965499983.html",
+      "published_at": "2026-12-28 11:47:39",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "cd4e8b884716",
+      "title": "国内首条时速200公里客运单线铁路！银巴铁路今天通车",
+      "summary": "12月28日，银川至巴彦浩特铁路正式建成通车，这也是国内首条时速200公里客运单线铁路，为西部地区高质量发展注入新动能。 　　银巴铁路为包银高铁支线工程，自银川站引出，穿越贺兰山进入内蒙古自治区阿拉善盟阿拉善左旗，终点巴彦浩特站，正线全长111.106公里，设计时速200公里。全线共设银川",
+      "source": "每日经济新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965479692.html",
+      "published_at": "2026-12-28 11:42:10",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-64-ma56p"
+      ],
+      "matched_line_names": [
+        "银巴线"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "d4a2a6f5322c",
+      "title": "今天起，京沪高铁首开一站直达列车，全程4小时08分！全国铁路实行新列车运行图",
+      "summary": "12月28日9时20分 　　G14次复兴号智能动车组 　　从上海虹桥站始发 　　中途一站不停，直达北京南站 　　全程4小时08分 　　G14次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组设计，总定员1347人，最高运行时速350公里。列车设有二等座、一等座、优选一等座和商务座",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612283965501261.html",
+      "published_at": "2026-12-28 11:16:27",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "6188eb1383ad",
+      "title": "京沪高铁首开“一站直达”列车，最快4小时8分",
+      "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图。京沪高铁首次开行北京南至上海虹桥间一站直达列车4列，两地间最快旅行时间为4小时08分。 　　今早9时20分，G14次复兴号智能动车组从上海虹桥站始发，中途一站不停，直达北京南站。该车采用复兴号CR400BF-BS型智能动车组",
+      "source": "上观新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965501612.html",
+      "published_at": "2026-12-28 10:59:16",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "1f7e39fdd577",
+      "title": "玩溜早餐荟｜京内观光旅游列车元旦开通；京沪高铁调图提速；南航C919新机入列；国泰航空回应航班备降",
+      "summary": "【1】北京首列京内观光旅游列车元旦开通 　　12月27日，据北京日报消息，北京首列京内观光旅游列车“星光·燕赵号”北京站至古北口站线路将于2027年1月1日开通，运营时段设在1月元旦假期及周末。据悉，该列车可载客208人，票价128元起，旅客可通过铁路12306“铁路旅游”板块、“",
+      "source": "北京商报",
+      "url": "https://finance.eastmoney.com/a/202612283965448225.html",
+      "published_at": "2026-12-28 10:40:07",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2027-01-01",
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "e6cd096fbf45",
+      "title": "京沪高铁今天首次开行一站直达列车，1318公里仅需4小时8分钟",
+      "summary": "12月28日9时20分，G14次列车自上海虹桥站始发开往北京南站；同一时间，G3次列车自北京南站始发开往上海虹桥站。京沪高铁首次开行一站直达列车，1318公里仅需4小时8分钟。 　　12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁首次开行北京南至上海虹桥间一站直达列车",
+      "source": "上观新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965447520.html",
+      "published_at": "2026-12-28 10:27:54",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "baef477da709",
+      "title": "京沪高铁开行一站直达列车，交通运输ETF华夏（159666）盘中成交额居同类第一",
+      "summary": "截至9:58，A股三大指数集体下跌，上证指数跌0.18%，深证成指跌0.73%，创业板指跌0.78%。 　　物流运输板块强势上涨，交通运输ETF华夏（159666）盘中表现强势，成交额0.04亿元，稳居同类第一，成分股涨跌互现，盐田港上涨3.63%，中远海能上涨0.95%，招商轮船上涨",
+      "source": "每日经济新闻",
+      "url": "https://stock.eastmoney.com/a/202612283965432064.html",
+      "published_at": "2026-12-28 10:09:31",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "07a5440e7b7c",
+      "title": "现场直击！山东首趟直达香港高铁列车今日开行",
+      "summary": "山东首趟直达香港高铁列车开通啦！ 　　12月28日6时56分，G870次列车从青岛站始发。这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。 　　一大早，旅客们便兴致勃勃地抵达青岛站，他们有的中途在深圳下车看望孩子，有的直奔香港一睹维多利亚湾的海滨风光。“方便",
+      "source": "海报新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965555575.html",
+      "published_at": "2026-12-28 10:04:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "17ea5908f831",
+      "title": "北京上班、上海吃夜宵：京沪高铁首次“一站直达”，4小时08分",
+      "summary": "新京报贝壳财经讯12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。 这是京沪高铁“黄金通道”上首次出现的“一站直达”列车，有网友评论，“可以实现北京上班、上海吃夜宵的梦想”。 　　当天9时20分",
+      "source": "新京报",
+      "url": "https://finance.eastmoney.com/a/202612283965726158.html",
+      "published_at": "2026-12-28 09:48:37",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "8e930f4ca895",
+      "title": "12月28日投资日历 | 铁路客运价格规则自12月28日起施行",
+      "summary": "（1）12月28日有180亿元隔夜逆回购到期。 　　（2）十四届全国人大常委会第二十六次会议于12月28日至31日在北京人民大会堂举行，审议国有资产法草案、刑事诉讼法修正草案、金融法草案、银行业监督管理法修订草案、中国人民银行法修订草案等。 　　（3）生态环境部于12月28日10时开启例行新闻发布会",
+      "source": "东方财富研究中心",
+      "url": "https://finance.eastmoney.com/a/202612283965371819.html",
+      "published_at": "2026-12-28 08:04:35",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-28",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "9f45e77c3953",
+      "title": "最高运营时速250公里 衡港高铁正式开通运营",
+      "summary": "12月28日5时51分，随着K6602次首班列车从沧州西站缓缓驶出，标志着河北衡水至沧州黄骅港的衡港高铁正式开通运营。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州泊头市、沧县、新华区、黄骅市，终至黄骅港站，正线全长224公里，衡港高铁通车后",
+      "source": "财联社",
+      "url": "https://finance.eastmoney.com/a/202612283965363189.html",
+      "published_at": "2026-12-28 07:21:06",
+      "category": "opened",
+      "confidence": 92,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-9g-1ekh6ei"
+      ],
+      "matched_line_names": [
+        "衡港高速线"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "af75ee87ae61",
+      "title": "12月28日起 全国铁路实行新列车运行图",
+      "summary": "12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次。",
+      "source": "中国证券报",
+      "url": "https://finance.eastmoney.com/a/202612283965396264.html",
+      "published_at": "2026-12-28 07:18:50",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-28",
       "matched_line_ids": [],
       "matched_line_names": [],
       "ai_summary": null
@@ -31,88 +323,6 @@
       "ai_summary": null
     },
     {
-      "id": "209680ff5489",
-      "title": "科技早新闻丨京沪高铁首次开通直达列车；海龟可将体内微塑料传递给后代",
-      "summary": "早新闻来了 　　28日零时起，全国铁路实施2027年一季度列车运行图。京沪高铁首次开通直达列车，河北衡水至黄骅港高速铁路、银川至巴彦浩特铁路也在28日开通运营。（来源：央视新闻） 新华社记者 张晨霖 摄 　　中央气象台27日预计，未来3天，全国大部地区天气晴好，气温逐步回升，寒潮影响趋于结束",
-      "source": "科技日报",
-      "url": "https://stock.eastmoney.com/a/202612283965349444.html",
-      "published_at": "2026-12-28 06:04:19",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-2-c20ht",
-        "cn-b-adw0rr",
-        "cn-8k-1ekh6ei"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁",
-        "衡港高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "31a17ba47935",
-      "title": "今起全国铁路运行新图 T（特）K（快）高铁开跑！",
-      "summary": "今天起，T（特）K（快）字头的“新身份”列车，就和旅客朋友们见面了。 　　12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更。按照2026版《列车车次编排规定》确定新图车次编码，其中安排最高运行时速300公里的T（读“特”）字头动车组列车4271",
-      "source": "央视新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965321528.html",
-      "published_at": "2026-12-28 01:11:56",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "521d62843655",
-      "title": "铁路运输为锂电“出海”开辟新通道",
-      "summary": "本报记者李婷 　　12月26日，厦门海辰储能科技股份有限公司（以下简称“海辰储能”）旗下重庆海辰储能科技有限公司（以下简称“重庆海辰”）生产的两套4小时长时储能系统柜，在重庆渝巴物流专用铁路场站装车发运，经铁路运往福建厦门，随后换装海轮发往中东地区。这是全国首次开展大型储能柜整柜铁路专列运输",
-      "source": "证券日报",
-      "url": "https://finance.eastmoney.com/a/202612283965322510.html",
-      "published_at": "2026-12-28 00:59:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "f21e8ca93222",
-      "title": "启用新动车车次编码 12月28日起全国铁路实行2027年一季度运行图",
-      "summary": "北京商报讯（记者金朝力张继文）12月27日，北京商报记者从中国国家铁路集团有限公司获悉，12月28日零时起，全国铁路实行2027年一季度列车运行图，同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。 　　调图后，全国铁路安排图定旅客列车12418列，均按照2026版《列车车次编排规定",
-      "source": "北京商报",
-      "url": "https://finance.eastmoney.com/a/202612273965319623.html",
-      "published_at": "2026-12-27 20:59:12",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "c282ddec604c",
-      "title": "银川至巴彦浩特铁路12月28日建成通车",
-      "summary": "张翔中经记者路炳阳银川报道 银川至巴彦浩特铁路12月28日建成通车。国铁兰州局/ 图 　　银川至巴彦浩特铁路（以下简称“银巴铁路”）将于12月28日建成通车，阿拉善盟盟府巴彦浩特接入全国快速铁路网，为新时代西部大开发、边疆地区高质量发展注入新动能。 　　银巴铁路为包银高铁支线工程，",
-      "source": "中国经营报",
-      "url": "https://finance.eastmoney.com/a/202612273965294763.html",
-      "published_at": "2026-12-27 19:56:24",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [
-        "cn-q9-1nx2drb"
-      ],
-      "matched_line_names": [
-        "包银高速线"
-      ],
-      "ai_summary": null
-    },
-    {
       "id": "7bb987d95007",
       "title": "济滨高铁开通运营，山东高铁运营里程重回全国第一",
       "summary": "12月26日10：28，滨州站迎来济滨高铁G7000次首发车的旅客。“以前开车去济南要三小时，现在坐高铁一个多小时就到。”候车厅里，滨州市民赵女士难掩激动，“滨州终于有了自己的高铁！” 　　当日，天津至潍坊高速铁路济南联络线，即济南至滨州高速铁路（以下简称济滨高铁）正式开通，济南市济阳区",
@@ -123,88 +333,10 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-vc-ftxcce"
+        "cn-vf-ftxcce"
       ],
       "matched_line_names": [
         "济滨高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "97619da6935f",
-      "title": "全程4小时08分！明天起，京沪高铁一站直达",
-      "summary": "12月28日9时20分 G14次复兴号智能动车组 将从上海虹桥站始发 中途一站不停，直达北京南站 全程4小时08分 　　12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。 　　G14次列车由中国铁路上海局集团有限公司上海客运段值乘",
-      "source": "新华社",
-      "url": "https://finance.eastmoney.com/a/202612273965269421.html",
-      "published_at": "2026-12-27 18:59:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-2-c20ht",
-        "cn-b-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "8d51c5f91dea",
-      "title": "京沪高铁首次开通直达列车",
-      "summary": "据央视新闻，12月28日零时起，全国铁路实施2027年一季度列车运行图。京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。12月28日9时20分，G14次复兴号智能动车组将从上海虹桥站始发，中途一站不停，直达北京南站，全程4小时08分。",
-      "source": "第一财经",
-      "url": "https://finance.eastmoney.com/a/202612273965228760.html",
-      "published_at": "2026-12-27 16:25:31",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-2-c20ht",
-        "cn-b-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "d7eb9e1b6f4b",
-      "title": "明起上海北京更快了 京沪高铁一站直达",
-      "summary": "21财经12月27日电，12月28日零时起，全国铁路实施2027年一季度列车运行图。京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。12月28日9时20分，G14次复兴号智能动车组将从上海虹桥站始发，中途一站不停，直达北京南站，全程4小时08分。",
-      "source": "21财经",
-      "url": "https://finance.eastmoney.com/a/202612273965234412.html",
-      "published_at": "2026-12-27 16:21:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-2-c20ht",
-        "cn-b-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "5d8ecf740689",
-      "title": "铁路12月28日调图，徐兰高铁郑徐段达速350公里运行",
-      "summary": "【大河财立方记者陈诗昂通讯员李晶晶王强】12月27日，大河财立方记者从中国铁路郑州局集团有限公司（以下简称“国铁集团郑州局”）获悉，12月28日零时起，国铁集团郑州局将实行2027年一季度列车运行图，同时实施第二批列车车次变更，与全国铁路同步实施，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次",
-      "source": "大河财立方",
-      "url": "https://finance.eastmoney.com/a/202612273965295133.html",
-      "published_at": "2026-12-27 15:11:08",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [
-        "cn-54-tew5tk"
-      ],
-      "matched_line_names": [
-        "徐兰高速线"
       ],
       "ai_summary": null
     },
@@ -219,14 +351,12 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-2-c20ht",
-        "cn-b-adw0rr",
-        "cn-8k-1ekh6ei"
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
       ],
       "matched_line_names": [
         "京沪线",
-        "京沪高铁",
-        "衡港高速线"
+        "京沪高铁"
       ],
       "ai_summary": null
     },
@@ -241,28 +371,10 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-vc-ftxcce"
+        "cn-vf-ftxcce"
       ],
       "matched_line_names": [
         "济滨高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "91bedbf2e54c",
-      "title": "银川至巴彦浩特铁路明日建成通车",
-      "summary": "据国铁兰州局消息，银川至巴彦浩特铁路（以下简称“银巴铁路”）将于12月28日建成通车，阿拉善盟盟府巴彦浩特接入全国快速铁路网，为边疆地区高质量发展注入新动能。 　　银巴铁路为包银高铁支线工程，自银川站引出，经宁夏回族自治区银川市金凤区、西夏区、永宁县，穿越贺兰山进入内蒙古自治区阿拉善盟阿拉善左旗",
-      "source": "界面新闻",
-      "url": "https://finance.eastmoney.com/a/202612273965183559.html",
-      "published_at": "2026-12-27 12:11:40",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-q9-1nx2drb"
-      ],
-      "matched_line_names": [
-        "包银高速线"
       ],
       "ai_summary": null
     },
@@ -277,7 +389,7 @@
       "confidence": 76,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-2c-cxox0"
+        "cn-k-cxox0"
       ],
       "matched_line_names": [
         "南防线"
@@ -295,7 +407,7 @@
       "confidence": 92,
       "extracted_date": "2026-12-28",
       "matched_line_ids": [
-        "cn-8k-1ekh6ei"
+        "cn-9g-1ekh6ei"
       ],
       "matched_line_names": [
         "衡港高速线"
@@ -313,7 +425,7 @@
       "confidence": 92,
       "extracted_date": "2026-12-28",
       "matched_line_ids": [
-        "cn-8k-1ekh6ei"
+        "cn-9g-1ekh6ei"
       ],
       "matched_line_names": [
         "衡港高速线"
@@ -331,7 +443,7 @@
       "confidence": 92,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-2e-1kzx7in"
+        "cn-3u-1kzx7in"
       ],
       "matched_line_names": [
         "南珠高速线"
@@ -349,42 +461,10 @@
       "confidence": 68,
       "extracted_date": null,
       "matched_line_ids": [
-        "cn-85-ev4p5"
+        "cn-91-ev4p5"
       ],
       "matched_line_names": [
         "成昆线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "56f613692357",
-      "title": "长株潭城际铁路开通运营十周年 累计发送旅客1.28亿人次",
-      "summary": "中新社长沙12月26日电 (记者鲁毅)　12月26日，湖南首条跨市城市轨道交通线路长株潭城际铁路开通运营十周年。记者从中国铁路广州局集团有限公司获悉，十年间，这条城际通道累计发送旅客1.28亿人次，安全运营3652天。 　　2016年12月26日6时35分，长株潭城际铁路首趟列车从长沙站驶出",
-      "source": "中国新闻网",
-      "url": "https://finance.eastmoney.com/a/202612263965152667.html",
-      "published_at": "2026-12-26 16:55:26",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "4b2ad8269acf",
-      "title": "济滨高铁开通运营 山东高铁运营里程超3500公里",
-      "summary": "据山东省交通运输厅消息，12月26日上午，济滨高铁正式开通运营，山东省高铁运营里程突破3500公里。济滨高铁是连接济南与滨州的高铁通道，正线全长145.3公里，途经济南、滨州2市7个县区，设济南东、遥墙机场、济阳、商河、惠民、滨州6座车站。济滨高铁的开通运营，结束了滨州市主城区不通高铁的历史",
-      "source": "财联社",
-      "url": "https://finance.eastmoney.com/a/202612263965102453.html",
-      "published_at": "2026-12-26 15:08:57",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-vc-ftxcce"
-      ],
-      "matched_line_names": [
-        "济滨高速线"
       ],
       "ai_summary": null
     },
@@ -496,12 +576,8 @@
       "category": "general",
       "confidence": 68,
       "extracted_date": null,
-      "matched_line_ids": [
-        "xiongshang-hsr"
-      ],
-      "matched_line_names": [
-        "雄商高速铁路（雄安—商丘）"
-      ],
+      "matched_line_ids": [],
+      "matched_line_names": [],
       "ai_summary": null
     },
     {
@@ -514,67 +590,24 @@
       "category": "construction",
       "confidence": 60,
       "extracted_date": null,
-      "matched_line_ids": [
-        "cn-r9-1ixeuca"
-      ],
-      "matched_line_names": [
-        "西渝高速线"
-      ],
+      "matched_line_ids": [],
+      "matched_line_names": [],
       "ai_summary": null
     }
   ],
   "milestones": [
     {
-      "id": "ms-news-c282ddec604c",
-      "date_label": "2026-12-28",
-      "sort_key": "2026-12-28",
-      "title": "银川至巴彦浩特铁路12月28日建成通车",
-      "line_id": "cn-q9-1nx2drb",
-      "line_name": "包银高速线",
-      "stage_tag": "即将开通",
-      "service_type": "passenger_hsr",
-      "design_speed": 350,
-      "summary": "张翔中经记者路炳阳银川报道 银川至巴彦浩特铁路12月28日建成通车。国铁兰州局/ 图 　　银川至巴彦浩特铁路（以下简称“银巴铁路”）将于12月28日建成通车，阿拉善盟盟府巴彦浩特接入全国快速铁路网，为新时代西部大开发、边疆地区高质量发展注入新动能。 　　银巴铁路为包银高铁支线工程，",
-      "source_url": "https://finance.eastmoney.com/a/202612273965294763.html"
-    },
-    {
       "id": "ms-news-92027d8c787f",
       "date_label": "2026-12-28",
       "sort_key": "2026-12-28",
       "title": "衡水至黄骅港高铁12月28日开通运营",
-      "line_id": "cn-8k-1ekh6ei",
+      "line_id": "cn-9g-1ekh6ei",
       "line_name": "衡港高速线",
-      "stage_tag": "即将开通",
-      "service_type": "passenger_hsr",
-      "design_speed": 350,
-      "summary": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
-      "source_url": "https://finance.eastmoney.com/a/202612263965133981.html"
-    },
-    {
-      "id": "ms-news-0393f38fbf46",
-      "date_label": "2026-12-28",
-      "sort_key": "2026-12-28",
-      "title": "京津冀协同发展注入新动能，衡水至黄骅港高铁12月28日开通运营",
-      "line_id": "cn-8k-1ekh6ei",
-      "line_name": "衡港高速线",
-      "stage_tag": "即将开通",
-      "service_type": "passenger_hsr",
-      "design_speed": 350,
-      "summary": "文汇报记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县",
-      "source_url": "https://finance.eastmoney.com/a/202612263965133887.html"
-    },
-    {
-      "id": "ms-line-cn-8k-1ekh6ei",
-      "date_label": "2026 年预计开通",
-      "sort_key": "2026-12-31",
-      "title": "衡港高速线（250km/h · 224km）",
-      "line_id": "cn-8k-1ekh6ei",
-      "line_name": "衡港高速线",
-      "stage_tag": "联调联试",
+      "stage_tag": "已开通",
       "service_type": "passenger_hsr",
       "design_speed": 250,
-      "summary": "衡水至黄骅港高速铁路（衡港高铁），正线全长224公里，设计时速250km/h，定于2026年12月28日正式开通运营。",
-      "source_url": "https://data.humdata.org/dataset/hotosm_chn_railways"
+      "summary": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
+      "source_url": "https://finance.eastmoney.com/a/202612263965133981.html"
     },
     {
       "id": "ms-line-chengyu-middle",
@@ -671,13 +704,13 @@
       "id": "ms-line-xiyu-hsr",
       "date_label": "2028 年预计开通",
       "sort_key": "2028-12-31",
-      "title": "西渝高速铁路·正线（西安东—安康西—达州南—重庆西）（350km/h · 649km）",
+      "title": "西渝高速铁路·康渝段正线（安康西—达州南—重庆西）（350km/h · 478km）",
       "line_id": "xiyu-hsr",
-      "line_name": "西渝高速铁路·正线（西安东—安康西—达州南—重庆西）",
+      "line_name": "西渝高速铁路·康渝段正线（安康西—达州南—重庆西）",
       "stage_tag": "在建节点",
       "service_type": "passenger_hsr",
       "design_speed": 350,
-      "summary": "穿越秦岭与大巴山腹地的 350km/h 双山脉高桥隧干线（含西康段与康渝西线正线），于樊哙站分岔出万州支线（经开州至万州北）。",
+      "summary": "西渝高铁大巴山腹地在建正线（康渝段），北接已开通的西康高铁（安康西），于樊哙站分岔出万州支线（经开州至万州北）。",
       "source_url": "https://www.ndrc.gov.cn/"
     },
     {
@@ -814,8 +847,8 @@
   "proposals": [
     {
       "id": "prop-cn-8k-1ekh6ei-operational",
-      "created_at": "2026-12-27T23:29:37.982Z",
-      "status": "applied",
+      "created_at": "2026-12-27T09:36:26.823Z",
+      "status": "pending",
       "proposal_type": "stage_upgrade",
       "line_id": "cn-8k-1ekh6ei",
       "line_name": "衡港高速线",
@@ -824,17 +857,55 @@
       "proposed_status": "operational",
       "proposed_sub_stage": "operational",
       "proposed_open_year": 2026,
-      "proposed_note": "12月28日零时起，全国铁路实施2027年一季度列车运行图。河北衡水至黄骅港高速铁路等两条线路也将在明天开通运营。 　　衡港高铁明天开通运营 　　河北衡水至黄骅港高速铁路将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所",
+      "proposed_note": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
       "confidence": 92,
-      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（明起两条铁路将开通运营，京沪高铁首开一站直达）",
-      "evidence_title": "明起两条铁路将开通运营，京沪高铁首开一站直达",
-      "evidence_source": "新闻联播",
-      "evidence_url": "https://finance.eastmoney.com/a/202612273965332518.html",
-      "evidence_date": "2026-12-27 14:56:00"
+      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（衡水至黄骅港高铁12月28日开通运营）",
+      "evidence_title": "衡水至黄骅港高铁12月28日开通运营",
+      "evidence_source": "每日经济新闻",
+      "evidence_url": "https://finance.eastmoney.com/a/202612263965133981.html",
+      "evidence_date": "2026-12-26 21:56:35"
+    },
+    {
+      "id": "prop-cn-4i-1ekh6ei-operational",
+      "created_at": "2026-12-27T06:24:15.659Z",
+      "status": "pending",
+      "proposal_type": "stage_upgrade",
+      "line_id": "cn-4i-1ekh6ei",
+      "line_name": "衡港高速线",
+      "current_status": "under_construction",
+      "current_sub_stage": "joint_testing",
+      "proposed_status": "operational",
+      "proposed_sub_stage": "operational",
+      "proposed_open_year": 2026,
+      "proposed_note": "12月26日，据中国铁路消息，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州市泊头市、沧县、新华区",
+      "confidence": 92,
+      "reason": "实时新闻检测到「衡港高速线」最新阶段进展（衡水至黄骅港高铁12月28日开通运营）",
+      "evidence_title": "衡水至黄骅港高铁12月28日开通运营",
+      "evidence_source": "每日经济新闻",
+      "evidence_url": "https://finance.eastmoney.com/a/202612263965133981.html",
+      "evidence_date": "2026-12-26 21:56:35"
+    },
+    {
+      "id": "alert-636f56275cb4",
+      "created_at": "2026-12-25T11:14:57.765Z",
+      "status": "pending",
+      "proposal_type": "new_line_alert",
+      "line_id": null,
+      "line_name": "广东广珠澳铁路有限公司成立",
+      "proposed_status": "planned",
+      "proposed_sub_stage": "long_term_plan",
+      "proposed_open_year": 2026,
+      "proposed_note": "本报讯 （记者袁传玺）天眼查App显示，近日，广东广珠澳铁路有限公司成立，注册资本48.98亿元，经营范围包括公共铁路运输、铁路运输辅助活动、旅客票务代理等，由广东琴澳铁路建设投资有限公司、珠海交通集团有限公司、广东省铁路建设投资集团有限公司共同持股。",
+      "confidence": 78,
+      "reason": "检测到全网最新新线开通/批复情报（可一键采纳收录至日程或配合 OSM 脚本入图）",
+      "evidence_title": "广东广珠澳铁路有限公司成立",
+      "evidence_source": "证券日报",
+      "evidence_url": "https://finance.eastmoney.com/a/202612253964307951.html",
+      "evidence_date": "2026-12-25 14:46:00"
     }
   ],
   "settings": {
-    "autoAcceptHighConfidence": true,
+    "autoAcceptHighConfidence": false,
     "syncIntervalMinutes": 60,
     "llmBaseUrl": "",
     "llmApiKey": "",

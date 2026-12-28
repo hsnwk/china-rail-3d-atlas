@@ -127,7 +127,7 @@ export default function App() {
   // Hydrate persisted custom GeoJSON from IndexedDB, or load full national 100-400 km/h network
   useEffect(() => {
     let active = true;
-    const DATA_VERSION = '2026-12-27-v3';
+    const DATA_VERSION = '2026-12-28-v4';
     const prevVer = localStorage.getItem('china-hsr-atlas-data-version');
     const clearStale = prevVer !== DATA_VERSION
       ? clearAllDatasetsFromIdb().then(() => localStorage.setItem('china-hsr-atlas-data-version', DATA_VERSION)).catch(() => {})

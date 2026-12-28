@@ -66,10 +66,10 @@ function loadRailGeoJSON() {
   return JSON.parse(fs.readFileSync(RAIL_GEOJSON_PATH, 'utf8'));
 }
 
-function atomicWriteJson(filePath, data) {
+function atomicWriteJson(filePath, data, compact = false) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   const tmp = `${filePath}.${process.pid}.tmp`;
-  fs.writeFileSync(tmp, JSON.stringify(data, null, 2), 'utf8');
+  fs.writeFileSync(tmp, compact ? JSON.stringify(data) : JSON.stringify(data, null, 2), 'utf8');
   fs.renameSync(tmp, filePath);
 }
 
@@ -152,6 +152,19 @@ function buildLineMatchers(railFc) {
     if (p.name.includes('淮蚌')) aliases.add('淮蚌高铁');
     if (p.name.includes('淮阜')) aliases.add('淮阜高铁');
     if (p.name.includes('巢马')) aliases.add('巢马高铁');
+    if (p.name.includes('银巴')) {
+      aliases.add('银巴铁路');
+      aliases.add('银巴高铁');
+      aliases.add('银川至巴彦浩特铁路');
+      aliases.add('银川至巴彦浩特');
+    }
+    if (p.name.includes('包西高速')) aliases.add('西延高铁');
+    if (p.name.includes('武宜段')) aliases.add('武宜高铁');
+    if (p.name.includes('金建')) aliases.add('金建高铁');
+    if (p.name.includes('哈伊')) aliases.add('哈伊高铁');
+    if (p.name.includes('杭衢')) aliases.add('杭衢高铁');
+    if (p.name.includes('宜兴高速')) aliases.add('宜兴高铁');
+    if (p.name === '西渝高速线') aliases.add('西康高铁');
 
     matchers.push({
       line_id: p.line_id,
@@ -263,23 +276,37 @@ function classifyArticle(title, content) {
 }
 
 function matchLines(title, content) {
-  const matched = [];
+  const titleHits = [];
+  const bodyHits = [];
   const seen = new Set();
-  const text = `${title} ${content.slice(0, 260)}`;
+  const body = content.slice(0, 260);
 
   for (const m of lineMatchers) {
     if (seen.has(m.line_id)) continue;
-    // Prefer title match first, then body match for longer aliases (>= 4 chars)
-    const hit = m.aliases.some(
-      (alias) => title.includes(alias) || (alias.length >= 4 && text.includes(alias))
-    );
-    if (hit) {
+    if (m.aliases.some((alias) => title.includes(alias))) {
       seen.add(m.line_id);
-      matched.push(m);
-      if (matched.length >= 3) break;
+      titleHits.push(m);
+      if (titleHits.length >= 3) break;
     }
   }
-  return matched;
+  if (titleHits.length > 0) return titleHits;
+
+  // Guard: if the title explicitly names a specific railway (e.g. "银川至巴彦浩特铁路") that wasn't matched in title,
+  // do NOT falsely hijack it onto a parent/neighboring railway mentioned in the article body (e.g. "包银高铁支线工程")!
+  const titleHasExplicitLine =
+    /[\u4e00-\u9fa5]{2,14}(?:高速铁路|高铁|铁路|客专|城际)/.test(title) &&
+    !/(全国铁路|中国铁路|长三角铁路|国铁|这条高铁|新线)/.test(title);
+  if (titleHasExplicitLine) return [];
+
+  for (const m of lineMatchers) {
+    if (seen.has(m.line_id)) continue;
+    if (m.aliases.some((alias) => alias.length >= 4 && body.includes(alias))) {
+      seen.add(m.line_id);
+      bodyHits.push(m);
+      if (bodyHits.length >= 3) break;
+    }
+  }
+  return bodyHits;
 }
 
 async function optionalLlmEnrich(newsItem) {
@@ -317,29 +344,48 @@ async function optionalLlmEnrich(newsItem) {
   }
 }
 
+function getTodayBeijingDate() {
+  return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
 function buildScheduleMilestones(railFc, newsItems) {
   const milestones = [];
+  const todayBj = getTodayBeijingDate();
+  const lineSpeedMap = new Map(
+    (railFc.features || []).map((f) => [
+      f.properties?.line_id,
+      { speed: f.properties?.design_speed || 350, svc: f.properties?.service_type || 'passenger_hsr' },
+    ])
+  );
+  const seenNewsEvents = new Set();
 
-  // 1. Concrete dated events from live news
+  // 1. Concrete dated events from live news (deduped by date + line/stem, dynamic 已开通 vs 即将开通!)
   for (const n of newsItems) {
     if (!n.extracted_date) continue;
     if (!['opened', 'joint_testing', 'construction', 'approved'].includes(n.category)) continue;
+    const primaryLineId = n.matched_line_ids[0] ?? null;
+    const dedupKey = `${n.extracted_date}::${primaryLineId || n.title.slice(0, 10)}`;
+    if (seenNewsEvents.has(dedupKey)) continue;
+    seenNewsEvents.add(dedupKey);
+
+    const isAlreadyOpened = n.category === 'opened' && n.extracted_date <= todayBj;
     const stageMap = {
-      opened: '即将开通',
+      opened: isAlreadyOpened ? '已开通' : '即将开通',
       joint_testing: '联调联试',
       construction: '在建节点',
       approved: '前期批复',
     };
+    const meta = primaryLineId ? lineSpeedMap.get(primaryLineId) : null;
     milestones.push({
       id: `ms-news-${n.id}`,
       date_label: n.extracted_date,
       sort_key: n.extracted_date,
       title: n.title,
-      line_id: n.matched_line_ids[0] ?? null,
+      line_id: primaryLineId,
       line_name: n.matched_line_names[0] ?? '全国铁路新动态',
-      stage_tag: n.matched_line_ids.length ? stageMap[n.category] : '新线快讯',
-      service_type: n.category === 'freight' ? 'freight' : 'passenger_hsr',
-      design_speed: 350,
+      stage_tag: n.matched_line_ids.length ? stageMap[n.category] : (isAlreadyOpened ? '已开通' : '新线快讯'),
+      service_type: meta?.svc || (n.category === 'freight' ? 'freight' : 'passenger_hsr'),
+      design_speed: meta?.speed || 350,
       summary: n.ai_summary || n.summary,
       source_url: n.url,
     });
@@ -402,7 +448,7 @@ function applyProposalToGeoJSON(proposalId) {
         { title: `${prop.evidence_source} · ${prop.evidence_title.slice(0, 28)}`, url: prop.evidence_url },
         ...(target.properties.sources || []).slice(0, 3),
       ];
-      atomicWriteJson(RAIL_GEOJSON_PATH, railFc);
+      atomicWriteJson(RAIL_GEOJSON_PATH, railFc, true);
       updatedFeature = target;
       lineMatchers = buildLineMatchers(railFc);
       state.milestones = buildScheduleMilestones(railFc, state.news);
@@ -412,6 +458,92 @@ function applyProposalToGeoJSON(proposalId) {
   prop.status = 'applied';
   saveState();
   return { ok: true, proposal: prop, updatedFeature };
+}
+
+// Auto-ingest brand-new railway geometry from OpenStreetMap Overpass when a high-confidence new_line_alert opens
+async function tryAutoIngestNewLineFromOsm(prop) {
+  const stem = (prop.line_name || '')
+    .replace(/(高速铁路|高速线|高铁|铁路|客专|城际|线)$/g, '')
+    .trim();
+  if (!stem || stem.length < 2 || stem.length > 8) return null;
+
+  const q = `[out:json][timeout:25];
+(
+  way["railway"="rail"]["name"~"^${stem}"](18.0,73.5,53.6,135.2);
+);
+out geom tags;`;
+
+  for (const ep of ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']) {
+    try {
+      const res = await fetch(ep, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': UA },
+        body: 'data=' + encodeURIComponent(q),
+        signal: AbortSignal.timeout(25000),
+      });
+      if (!res.ok) continue;
+      const d = await res.json();
+      const ways = (d.elements || []).filter(
+        (e) => e.type === 'way' && Array.isArray(e.geometry) && e.geometry.length >= 2 && (!e.tags?.service || e.tags.service === 'main')
+      );
+      if (ways.length < 3) return null;
+
+      // Chain adjacent segments cleanly
+      const coordsList = ways.map((w) => w.geometry.map((g) => [Number(g.lon.toFixed(4)), Number(g.lat.toFixed(4))]));
+      let totalKm = 0;
+      const hav = (a, b) => {
+        const R = 6371, dLat = ((b[1] - a[1]) * Math.PI) / 180, dLon = ((b[0] - a[0]) * Math.PI) / 180;
+        const x = Math.sin(dLat / 2) ** 2 + Math.cos((a[1] * Math.PI) / 180) * Math.cos((b[1] * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+        return 2 * R * Math.asin(Math.sqrt(x));
+      };
+      for (const seg of coordsList) for (let i = 1; i < seg.length; i++) totalKm += hav(seg[i - 1], seg[i]);
+      if (totalKm < 15) return null;
+
+      const speedMatch = `${prop.evidence_title} ${prop.proposed_note}`.match(/(400|350|250|200|160)\s*公里/);
+      const speed = speedMatch ? Number(speedMatch[1]) : 250;
+      const lineId = `auto-${crypto.createHash('md5').update(stem).digest('hex').slice(0, 8)}`;
+      const railFc = loadRailGeoJSON();
+      if (railFc.features.some((f) => f.properties.line_id === lineId || (f.properties.name || '').startsWith(stem))) {
+        return null;
+      }
+
+      const newFeat = {
+        type: 'Feature',
+        id: lineId,
+        properties: {
+          line_id: lineId,
+          name: ways[0].tags?.name || prop.line_name,
+          parent_line_id: lineId,
+          parent_line_name: prop.line_name,
+          corridors: ['高速客运网'],
+          status: 'operational',
+          sub_stage: 'operational',
+          service_type: speed >= 200 ? 'passenger_hsr' : 'mixed',
+          design_speed: speed,
+          operating_speed: speed,
+          length_km: Math.round(totalKm),
+          bridge_tunnel_ratio: null,
+          start_year: null,
+          open_year: prop.proposed_open_year || new Date().getFullYear(),
+          station_ids: [],
+          elevation_profile: [],
+          notes: `${prop.proposed_note}（由每日自动同步从 OSM 实时入图，来源：${prop.evidence_source}）`,
+          sources: [{ title: `${prop.evidence_source} · ${prop.evidence_title.slice(0, 28)}`, url: prop.evidence_url }],
+        },
+        geometry: { type: 'MultiLineString', coordinates: coordsList },
+      };
+
+      railFc.features.push(newFeat);
+      atomicWriteJson(RAIL_GEOJSON_PATH, railFc, true);
+      prop.line_id = lineId;
+      prop.status = 'applied';
+      console.log(`[Intel Auto-Ingest] Added new OSM railway "${newFeat.properties.name}" (${Math.round(totalKm)} km, ${ways.length} ways)`);
+      return newFeat;
+    } catch {
+      continue;
+    }
+  }
+  return null;
 }
 
 async function runLiveSync() {
@@ -563,7 +695,7 @@ async function runLiveSync() {
           /(总里程|规划|投资|护航|监控系统)/.test(lineGuess);
         if (!isGenericPolicy && !existingProposalIds.has(pid)) {
           existingProposalIds.add(pid);
-          state.proposals.unshift({
+          const newAlertProp = {
             id: pid,
             created_at: new Date().toISOString(),
             status: 'pending',
@@ -572,23 +704,35 @@ async function runLiveSync() {
             line_name: lineGuess,
             proposed_status: SUB_TO_MACRO[inferred],
             proposed_sub_stage: inferred,
-            proposed_open_year: item.extracted_date ? Number(item.extracted_date.slice(0, 4)) : 2026,
+            proposed_open_year: item.extracted_date ? Number(item.extracted_date.slice(0, 4)) : new Date().getFullYear(),
             proposed_note: item.ai_summary || item.summary,
             confidence: item.confidence,
-            reason: '检测到全网最新新线开通/批复情报（可一键采纳收录至日程或配合 OSM 脚本入图）',
+            reason: '检测到全网最新新线开通/批复情报（可一键采纳或由每日同步从 OSM 自动拉取新线轨迹）',
             evidence_title: item.title,
             evidence_source: item.source,
             evidence_url: item.url,
             evidence_date: item.published_at,
-          });
+          };
+          state.proposals.unshift(newAlertProp);
+
+          if (
+            state.settings.autoAcceptHighConfidence &&
+            newAlertProp.confidence >= 88 &&
+            newAlertProp.proposed_status === 'operational'
+          ) {
+            await tryAutoIngestNewLineFromOsm(newAlertProp);
+          }
         }
       }
     }
 
     // Strip internal helper field before storing
+    // Reload fresh GeoJSON from disk so milestones immediately reflect any auto-applied openings!
+    const latestRailFc = loadRailGeoJSON();
+    lineMatchers = buildLineMatchers(latestRailFc);
     state.news = topNews.map(({ _inferredStage, ...clean }) => clean);
     state.proposals = state.proposals.slice(0, 40);
-    state.milestones = buildScheduleMilestones(railFc, state.news);
+    state.milestones = buildScheduleMilestones(latestRailFc, state.news);
     state.total_fetched = state.news.length;
     state.last_synced_at = new Date().toISOString();
     saveState();
