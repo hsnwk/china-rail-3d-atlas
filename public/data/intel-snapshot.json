@@ -1,7 +1,141 @@
 {
-  "last_synced_at": "2026-12-28T13:44:38.650Z",
+  "last_synced_at": "2026-12-29T02:46:13.870Z",
   "total_fetched": 36,
   "news": [
+    {
+      "id": "a84956792b8a",
+      "title": "主动ETF最新持仓：药明康德获大幅增持，京沪高铁居增持首位",
+      "summary": "据21财经雷达统计，12月29日，共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月28日，主动ETF十大重仓股名单较上期未变；持仓变动个股中，140只获增持、6只新进、572只遭减持。 　　据21财经雷达统计，主动ETF十大重仓股名单较上期未变。持股市值前三位是贵州茅台",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612293966575367.html",
+      "published_at": "2026-12-29 09:28:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "0baa35fba0e3",
+      "title": "主动ETF最新加仓京沪高铁、工商银行 新进湘财股份、金证股份",
+      "summary": "今日共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月28日，最新获主动ETF增持的个股共146只，包括京沪高铁、工商银行、邮储银行、中国人保、云天化、中国银行、隆鑫通用、交通银行、北方稀土、紫江企业等。加仓力度居首的是京沪高铁，目前共有5只主动ETF",
+      "source": "21财经",
+      "url": "https://finance.eastmoney.com/a/202612293966437486.html",
+      "published_at": "2026-12-29 08:59:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "bec4cdef6b54",
+      "title": "京平综合物流枢纽铁路马坊站北场区启用",
+      "summary": "昨天（12月28日），位于北京市平谷区马坊镇的京平综合物流枢纽铁路马坊站北场区正式启用。开往俄罗斯的中欧班列、开往阿拉木图的中亚班列同步启程，满载汽车配件、日用品、瓷砖等京津冀货物，运往欧洲及中亚市场。 　　此次启用的北场区是马坊站新增的货运作业片区，新建作业线7条，年装卸能力达600",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612293966136761.html",
+      "published_at": "2026-12-29 07:03:02",
+      "category": "freight",
+      "confidence": 76,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "1d1f688638a2",
+      "title": "全国铁路实行2027年一季度列车运行图 新图新车次，出行有何新变化",
+      "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图，启用新的动车组列车车次编码体系。至此，列车车次变更全部完成。 　　新图新车次，出行乘车有何新变化？ 　　调图后，安排图定旅客列车12418列，增加219列。其中，最高运行时速350公里的G字头复兴号动车组列车1358列，最高运行时速",
+      "source": "人民日报",
+      "url": "https://finance.eastmoney.com/a/202612293966118413.html",
+      "published_at": "2026-12-29 06:09:32",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "d203429fe064",
+      "title": "银巴铁路正式开通运营",
+      "summary": "12月28日上午，K9668次动车组列车从内蒙古阿拉善盟巴彦浩特站缓缓驶出，银川至巴彦浩特铁路正式通车运营。作为国家“八纵八横”高铁网京兰通道的重要延伸，以及国内首条时速200公里单线高速铁路，银巴铁路的开通标志着巴彦浩特镇正式结束不通铁路的历史，为宁蒙两个自治区协同发展再添一条交通大动脉",
+      "source": "经济参考报",
+      "url": "https://finance.eastmoney.com/a/202612293966093645.html",
+      "published_at": "2026-12-29 02:35:26",
+      "category": "opened",
+      "confidence": 92,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-64-ma56p"
+      ],
+      "matched_line_names": [
+        "银巴线"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "f1513fcb5fe9",
+      "title": "时报数说 云南高铁开通运营10周年 累计运送旅客超3.2亿人次",
+      "summary": "",
+      "source": "证券时报",
+      "url": "https://finance.eastmoney.com/a/202612293966082126.html",
+      "published_at": "2026-12-29 02:18:34",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "ec33365553c7",
+      "title": "全国铁路定新图开新线 流动中国添活力",
+      "summary": "12月28日，全国铁路自零时起实行2027年一季度列车运行图。同日，多地新线投入运营。调图优化、新线开通，一条条铁道串联起发展的脉动，流动中国活力更足。 　　调图后，全国铁路安排图定旅客列车12418列，安排货物列车24068列，旅客列车、货物列车较调图前分别增加219列、94列。",
+      "source": "上海证券报",
+      "url": "https://finance.eastmoney.com/a/202612293966076580.html",
+      "published_at": "2026-12-29 01:29:37",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "a3f9d249197e",
+      "title": "美股存储板块领跌芯片股；古巴宣布与美国断交；京沪高铁首次开行一站直达列车；南京发行Token券；字节通报违规案例丨每经晚参",
+      "summary": "【美股开盘】 　　12月28日，美股三大指数集体低开，道琼斯指数跌0.25%，标普500指数跌0.40%，纳斯达克综合指数跌0.63%。芯片股走低，存储板块领跌，美光科技、海力士、闪迪跌超4%，西部数据、希捷科技跌超2%。美股“科技七巨头”普跌，苹果股价上涨0.34%，谷歌-C股价下跌",
+      "source": "每日经济新闻",
+      "url": "https://forex.eastmoney.com/a/202612283966025350.html",
+      "published_at": "2026-12-28 22:49:36",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
     {
       "id": "5f6f8b90c24d",
       "title": "衡水至黄骅港高铁开通运营",
@@ -30,6 +164,20 @@
       "category": "general",
       "confidence": 68,
       "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "6af19fad12d0",
+      "title": "铁路新图实施，元旦假期上海市民坐火车出游提速",
+      "summary": "12月28日，全国铁路实施新运行图，恰逢元旦假期临近，中国铁路上海局集团有限公司（以下简称上铁集团）也发布了2027年元旦假期运输方案，新线路与新运行图，让假期上海市民坐火车出游提速。 　　据上铁集团介绍，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1",
+      "source": "上观新闻",
+      "url": "https://finance.eastmoney.com/a/202612283965951651.html",
+      "published_at": "2026-12-28 19:18:57",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-31",
       "matched_line_ids": [],
       "matched_line_names": [],
       "ai_summary": null
@@ -66,6 +214,20 @@
         "京沪线",
         "京沪高铁"
       ],
+      "ai_summary": null
+    },
+    {
+      "id": "6fab418ffabe",
+      "title": "铁路12306会员积分年底会清零吗？积分还能用于办理升席服务",
+      "summary": "据人民日报消息，铁路12306有关负责人介绍，按照现行火车票积分规则，积分从进入账户当天起连续12个月内有效。每笔积分分别计算有效期，到期未兑换的将自动作废。 　　账户积分首次累计达到10000分时，会员即具备兑换车票资格。旅客购票时认准车次上的“兑”字标识，就可以用积分支付，兑换比例为",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612283966023668.html",
+      "published_at": "2026-12-28 17:39:52",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
       "ai_summary": null
     },
     {
@@ -108,24 +270,6 @@
       "extracted_date": null,
       "matched_line_ids": [],
       "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "cd4e8b884716",
-      "title": "国内首条时速200公里客运单线铁路！银巴铁路今天通车",
-      "summary": "12月28日，银川至巴彦浩特铁路正式建成通车，这也是国内首条时速200公里客运单线铁路，为西部地区高质量发展注入新动能。 　　银巴铁路为包银高铁支线工程，自银川站引出，穿越贺兰山进入内蒙古自治区阿拉善盟阿拉善左旗，终点巴彦浩特站，正线全长111.106公里，设计时速200公里。全线共设银川",
-      "source": "每日经济新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965479692.html",
-      "published_at": "2026-12-28 11:42:10",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-64-ma56p"
-      ],
-      "matched_line_names": [
-        "银巴线"
-      ],
       "ai_summary": null
     },
     {
@@ -189,94 +333,6 @@
       "ai_summary": null
     },
     {
-      "id": "e6cd096fbf45",
-      "title": "京沪高铁今天首次开行一站直达列车，1318公里仅需4小时8分钟",
-      "summary": "12月28日9时20分，G14次列车自上海虹桥站始发开往北京南站；同一时间，G3次列车自北京南站始发开往上海虹桥站。京沪高铁首次开行一站直达列车，1318公里仅需4小时8分钟。 　　12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁首次开行北京南至上海虹桥间一站直达列车",
-      "source": "上观新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965447520.html",
-      "published_at": "2026-12-28 10:27:54",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "baef477da709",
-      "title": "京沪高铁开行一站直达列车，交通运输ETF华夏（159666）盘中成交额居同类第一",
-      "summary": "截至9:58，A股三大指数集体下跌，上证指数跌0.18%，深证成指跌0.73%，创业板指跌0.78%。 　　物流运输板块强势上涨，交通运输ETF华夏（159666）盘中表现强势，成交额0.04亿元，稳居同类第一，成分股涨跌互现，盐田港上涨3.63%，中远海能上涨0.95%，招商轮船上涨",
-      "source": "每日经济新闻",
-      "url": "https://stock.eastmoney.com/a/202612283965432064.html",
-      "published_at": "2026-12-28 10:09:31",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "07a5440e7b7c",
-      "title": "现场直击！山东首趟直达香港高铁列车今日开行",
-      "summary": "山东首趟直达香港高铁列车开通啦！ 　　12月28日6时56分，G870次列车从青岛站始发。这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。 　　一大早，旅客们便兴致勃勃地抵达青岛站，他们有的中途在深圳下车看望孩子，有的直奔香港一睹维多利亚湾的海滨风光。“方便",
-      "source": "海报新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965555575.html",
-      "published_at": "2026-12-28 10:04:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "17ea5908f831",
-      "title": "北京上班、上海吃夜宵：京沪高铁首次“一站直达”，4小时08分",
-      "summary": "新京报贝壳财经讯12月28日零时起，全国铁路实施2027年一季度列车运行图，京沪高铁将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。 这是京沪高铁“黄金通道”上首次出现的“一站直达”列车，有网友评论，“可以实现北京上班、上海吃夜宵的梦想”。 　　当天9时20分",
-      "source": "新京报",
-      "url": "https://finance.eastmoney.com/a/202612283965726158.html",
-      "published_at": "2026-12-28 09:48:37",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "8e930f4ca895",
-      "title": "12月28日投资日历 | 铁路客运价格规则自12月28日起施行",
-      "summary": "（1）12月28日有180亿元隔夜逆回购到期。 　　（2）十四届全国人大常委会第二十六次会议于12月28日至31日在北京人民大会堂举行，审议国有资产法草案、刑事诉讼法修正草案、金融法草案、银行业监督管理法修订草案、中国人民银行法修订草案等。 　　（3）生态环境部于12月28日10时开启例行新闻发布会",
-      "source": "东方财富研究中心",
-      "url": "https://finance.eastmoney.com/a/202612283965371819.html",
-      "published_at": "2026-12-28 08:04:35",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
       "id": "9f45e77c3953",
       "title": "最高运营时速250公里 衡港高铁正式开通运营",
       "summary": "12月28日5时51分，随着K6602次首班列车从沧州西站缓缓驶出，标志着河北衡水至沧州黄骅港的衡港高铁正式开通运营。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州泊头市、沧县、新华区、黄骅市，终至黄骅港站，正线全长224公里，衡港高铁通车后",
@@ -292,34 +348,6 @@
       "matched_line_names": [
         "衡港高速线"
       ],
-      "ai_summary": null
-    },
-    {
-      "id": "af75ee87ae61",
-      "title": "12月28日起 全国铁路实行新列车运行图",
-      "summary": "12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系，列车将于调图当日同步变为新车次。",
-      "source": "中国证券报",
-      "url": "https://finance.eastmoney.com/a/202612283965396264.html",
-      "published_at": "2026-12-28 07:18:50",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "35da377393cd",
-      "title": "今起全国铁路运行新图 T（特）K（快）高铁开跑",
-      "summary": "据“中国铁路”消息，12月28日零时起，全国铁路将实行2027年一季度列车运行图，同时实施第二批列车车次变更。按照2026版《列车车次编排规定》确定新图车次编码，其中安排最高运行时速300公里的T（读“特”）字头动车组列车4271列，最高运行时速200公里（含）至250公里（含）的",
-      "source": "第一财经",
-      "url": "https://finance.eastmoney.com/a/202612283965357518.html",
-      "published_at": "2026-12-28 07:06:10",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
       "ai_summary": null
     },
     {
@@ -429,42 +457,6 @@
       ],
       "matched_line_names": [
         "衡港高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "04a487135ccc",
-      "title": "设计时速350公里！这条高铁今日开通运营",
-      "summary": "12月26日，由广西交通投资集团有限公司投资建设、中国铁路南宁局集团有限公司代建的南珠高铁玉林北至岑溪东段开通运营，容县南站、岑溪东站同步建成投用，广西南宁至玉林容县、梧州岑溪实现高铁直达。 图为复兴号驶过岑溪跨G65包茂高速特大桥。陈果 摄 　　南珠高铁玉林北至岑溪东段是已开通南珠高铁南玉段的延伸",
-      "source": "科技日报",
-      "url": "https://finance.eastmoney.com/a/202612263965151273.html",
-      "published_at": "2026-12-26 18:08:59",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-3u-1kzx7in"
-      ],
-      "matched_line_names": [
-        "南珠高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "aea64ed6bf6e",
-      "title": "新成昆铁路全线开通运营4年 四川段发送旅客超8500万人次",
-      "summary": "中新网成都12月26日电 (记者刘忠俊王鹏)　12月26日，新成昆铁路迎来全线开通运营4周年。记者从中国铁路成都局集团有限公司获悉，4年来，新成昆铁路四川段累计发送旅客超8500万人次。 一列复兴号动车组正在进站，站台上旅客有序等待。余培胤 摄 　　新成昆铁路起自成都南站，途经四川省成都市",
-      "source": "中国新闻网",
-      "url": "https://finance.eastmoney.com/a/202612263965151368.html",
-      "published_at": "2026-12-26 17:42:47",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-91-ev4p5"
-      ],
-      "matched_line_names": [
-        "成昆线"
       ],
       "ai_summary": null
     },
@@ -844,28 +836,9 @@
       "source_url": "https://www.ndrc.gov.cn/"
     }
   ],
-  "proposals": [
-    {
-      "id": "alert-636f56275cb4",
-      "created_at": "2026-12-25T11:14:57.765Z",
-      "status": "pending",
-      "proposal_type": "new_line_alert",
-      "line_id": null,
-      "line_name": "广东广珠澳铁路有限公司成立",
-      "proposed_status": "planned",
-      "proposed_sub_stage": "long_term_plan",
-      "proposed_open_year": 2026,
-      "proposed_note": "本报讯 （记者袁传玺）天眼查App显示，近日，广东广珠澳铁路有限公司成立，注册资本48.98亿元，经营范围包括公共铁路运输、铁路运输辅助活动、旅客票务代理等，由广东琴澳铁路建设投资有限公司、珠海交通集团有限公司、广东省铁路建设投资集团有限公司共同持股。",
-      "confidence": 78,
-      "reason": "检测到全网最新新线开通/批复情报（可一键采纳收录至日程或配合 OSM 脚本入图）",
-      "evidence_title": "广东广珠澳铁路有限公司成立",
-      "evidence_source": "证券日报",
-      "evidence_url": "https://finance.eastmoney.com/a/202612253964307951.html",
-      "evidence_date": "2026-12-25 14:46:00"
-    }
-  ],
+  "proposals": [],
   "settings": {
-    "autoAcceptHighConfidence": false,
+    "autoAcceptHighConfidence": true,
     "syncIntervalMinutes": 60,
     "llmBaseUrl": "",
     "llmApiKey": "",
