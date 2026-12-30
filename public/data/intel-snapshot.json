@@ -1,7 +1,55 @@
 {
-  "last_synced_at": "2026-12-29T02:46:13.870Z",
-  "total_fetched": 36,
+  "last_synced_at": "2026-12-30T01:12:15.985Z",
+  "total_fetched": 35,
   "news": [
+    {
+      "id": "a2d675160029",
+      "title": "京沪高铁再提速，4小时8分钟一站直达，与航空竞争进入新阶段",
+      "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图。京沪高铁首次开行北京南至上海虹桥间一站直达列车，全程1318公里最快只需4小时8分钟，较此前最短运行时间缩短10分钟。 　　这次提速不只是压缩10分钟。调图后，京沪高铁列车全部由复兴号动车组担当，按时速350公里高标运行，",
+      "source": "21世纪经济报道",
+      "url": "https://finance.eastmoney.com/a/202612293966910955.html",
+      "published_at": "2026-12-29 18:43:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "616fc08c0c07",
+      "title": "核聚变核心装置如一节高铁列车，目标每度电7分钱：诺瓦聚变点亮等离子体迈出发电第一步",
+      "summary": "民营聚变企业诺瓦聚变12月29日宣布，其第一代核心验证装置“诺瓦一号”成功实现首次等离子体点亮。这一节点标志着这家2025年成立于上海临港的聚变企业，从物理与工程设计、关键部件研制与总装集成阶段正式迈入物理实验阶段，具备了开展高参数等离子体实验的能力，其场反位形小型模块化聚变堆（FRC-SMR",
+      "source": "澎湃新闻",
+      "url": "https://finance.eastmoney.com/a/202612293966704581.html",
+      "published_at": "2026-12-29 14:01:12",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "bd29e4a382a0",
+      "title": "2027年高铁扩网重塑客运格局 民航直面中短途客流分流考验",
+      "summary": "中经记者路炳阳孙丽朝北京报道 　　航班管家DAST近日发布《2027年高铁扩网对民航市场的分流效应测算报告》（以下简称《报告》）显示，2027年计划通车的高铁新线将对国内民航市场形成实质性分流。该机构筛选出17组铁路项目进行评估，认定其中10组会与民航航线形成正面竞争。 　　《报告",
+      "source": "中国经营报",
+      "url": "https://finance.eastmoney.com/a/202612293966681769.html",
+      "published_at": "2026-12-29 11:32:07",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
     {
       "id": "a84956792b8a",
       "title": "主动ETF最新持仓：药明康德获大幅增持，京沪高铁居增持首位",
@@ -273,66 +321,6 @@
       "ai_summary": null
     },
     {
-      "id": "d4a2a6f5322c",
-      "title": "今天起，京沪高铁首开一站直达列车，全程4小时08分！全国铁路实行新列车运行图",
-      "summary": "12月28日9时20分 　　G14次复兴号智能动车组 　　从上海虹桥站始发 　　中途一站不停，直达北京南站 　　全程4小时08分 　　G14次列车车型为复兴号CR400BF-BS型智能动车组，采用17节长编组设计，总定员1347人，最高运行时速350公里。列车设有二等座、一等座、优选一等座和商务座",
-      "source": "21世纪经济报道",
-      "url": "https://finance.eastmoney.com/a/202612283965501261.html",
-      "published_at": "2026-12-28 11:16:27",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "6188eb1383ad",
-      "title": "京沪高铁首开“一站直达”列车，最快4小时8分",
-      "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图。京沪高铁首次开行北京南至上海虹桥间一站直达列车4列，两地间最快旅行时间为4小时08分。 　　今早9时20分，G14次复兴号智能动车组从上海虹桥站始发，中途一站不停，直达北京南站。该车采用复兴号CR400BF-BS型智能动车组",
-      "source": "上观新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965501612.html",
-      "published_at": "2026-12-28 10:59:16",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "1f7e39fdd577",
-      "title": "玩溜早餐荟｜京内观光旅游列车元旦开通；京沪高铁调图提速；南航C919新机入列；国泰航空回应航班备降",
-      "summary": "【1】北京首列京内观光旅游列车元旦开通 　　12月27日，据北京日报消息，北京首列京内观光旅游列车“星光·燕赵号”北京站至古北口站线路将于2027年1月1日开通，运营时段设在1月元旦假期及周末。据悉，该列车可载客208人，票价128元起，旅客可通过铁路12306“铁路旅游”板块、“",
-      "source": "北京商报",
-      "url": "https://finance.eastmoney.com/a/202612283965448225.html",
-      "published_at": "2026-12-28 10:40:07",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2027-01-01",
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
       "id": "9f45e77c3953",
       "title": "最高运营时速250公里 衡港高铁正式开通运营",
       "summary": "12月28日5时51分，随着K6602次首班列车从沧州西站缓缓驶出，标志着河北衡水至沧州黄骅港的衡港高铁正式开通运营。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州泊头市、沧县、新华区、黄骅市，终至黄骅港站，正线全长224公里，衡港高铁通车后",
@@ -431,24 +419,6 @@
       "source": "每日经济新闻",
       "url": "https://finance.eastmoney.com/a/202612263965133981.html",
       "published_at": "2026-12-26 21:56:35",
-      "category": "opened",
-      "confidence": 92,
-      "extracted_date": "2026-12-28",
-      "matched_line_ids": [
-        "cn-9g-1ekh6ei"
-      ],
-      "matched_line_names": [
-        "衡港高速线"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "0393f38fbf46",
-      "title": "京津冀协同发展注入新动能，衡水至黄骅港高铁12月28日开通运营",
-      "summary": "文汇报记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，衡水至黄骅港高速铁路（以下简称衡港高铁）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县",
-      "source": "上观新闻",
-      "url": "https://finance.eastmoney.com/a/202612263965133887.html",
-      "published_at": "2026-12-26 21:50:16",
       "category": "opened",
       "confidence": 92,
       "extracted_date": "2026-12-28",
