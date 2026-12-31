@@ -1,7 +1,241 @@
 {
-  "last_synced_at": "2026-12-30T01:12:15.985Z",
-  "total_fetched": 35,
+  "last_synced_at": "2026-12-31T00:54:01.090Z",
+  "total_fetched": 37,
   "news": [
+    {
+      "id": "f0673b5ef240",
+      "title": "北上追雪、南下避寒，全国铁路今日启动元旦假期运输",
+      "summary": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。 　　元旦假期冰雪游热度持续走高。铁路部门从北京站开行夕发朝至直达亚布力南站的列车",
+      "source": "界面新闻",
+      "url": "https://finance.eastmoney.com/a/202612313968534243.html",
+      "published_at": "2026-12-31 06:57:25",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "f89824b62480",
+      "title": "新一年铁路调图提速增效",
+      "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。 　　中国国家铁路集团有限公司运输部相关负责人介绍，此次调图是国铁集团对全国铁路列车运行方案进行的一次全面优化调整，有利于进一步发挥现代化铁路网整体效能，有效提升客货运输能力",
+      "source": "经济日报",
+      "url": "https://finance.eastmoney.com/a/202612313968516415.html",
+      "published_at": "2026-12-31 05:55:20",
+      "category": "freight",
+      "confidence": 76,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "8d07e3ecd22e",
+      "title": "全国铁路今日启动元旦假期运输",
+      "summary": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。",
+      "source": "第一财经",
+      "url": "https://finance.eastmoney.com/a/202612313968513613.html",
+      "published_at": "2026-12-31 05:20:23",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "258f6c946dbc",
+      "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
+      "summary": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。 　　游客北京出发 　　睡一觉到亚布力雪场 　　元旦假期冰雪游热度持续走高",
+      "source": "央视新闻",
+      "url": "https://finance.eastmoney.com/a/202612313968510533.html",
+      "published_at": "2026-12-31 05:16:36",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "17d0364e7030",
+      "title": "京沪高铁：董事会审议通过《关于选举公司副董事长的议案》",
+      "summary": "证券日报网讯12月30日，京沪高铁发布公告称，公司于2026年12月30日召开第五届董事会第二十四次会议，审议通过《关于选举公司副董事长的议案》。",
+      "source": "证券日报",
+      "url": "https://finance.eastmoney.com/a/202612303968313538.html",
+      "published_at": "2026-12-30 21:27:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-30",
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "41aa4e5788b0",
+      "title": "津潍高铁天津段开始铺轨施工 设计时速350公里",
+      "summary": "观点网讯：12月30日，津潍高铁天津段进入铺轨施工阶段。津潍高铁是我国“八纵八横”高铁网的重要组成部分，设计时速350公里。 　　据了解，津潍高铁预计于2027年建成通车。届时将补齐天津市滨海新区南部高铁服务短板，完善环渤海区域高铁骨干网络，加强与河北省、山东半岛城市群的快速联通。",
+      "source": "观点地产网",
+      "url": "https://finance.eastmoney.com/a/202612303968444640.html",
+      "published_at": "2026-12-30 20:44:54",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "2c971d75c12d",
+      "title": "京沪高铁：股东会审议通过《关于补选公司董事的议案》等多项议案",
+      "summary": "证券日报网讯12月30日，京沪高铁发布公告称，公司于2026年12月30日召开2026年第一次临时股东会，审议通过《关于补选公司董事的议案》等多项议案。",
+      "source": "证券日报",
+      "url": "https://finance.eastmoney.com/a/202612303968254583.html",
+      "published_at": "2026-12-30 20:41:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-30",
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "2e74a6f71777",
+      "title": "神州高铁：子公司北神投资完成转让北交新能20.02%股权",
+      "summary": "上证智讯 12月30日，神州高铁发布公告称，经公司董事会审议通过，公司全资子公司北京神州高铁投资管理有限公司（以下简称“北神投资”）在北京产权交易所公开挂牌转让其持有的北京北交新能科技有限公司（以下简称“北交新能”）20.0249%股权，北神投资于2026年11月13日收到全部股权转让款",
+      "source": "上海证券报·中国证券网",
+      "url": "https://finance.eastmoney.com/a/202612303968209645.html",
+      "published_at": "2026-12-30 20:01:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-11-13",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "6e3fa3585cbb",
+      "title": "神州高铁：将于2027年1月15日召开2027年第一次临时股东会",
+      "summary": "证券日报网讯12月30日，神州高铁发布公告称，公司将于2027年1月15日召开2027年第一次临时股东会。",
+      "source": "证券日报",
+      "url": "https://finance.eastmoney.com/a/202612303968198719.html",
+      "published_at": "2026-12-30 19:42:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2027-01-15",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "f92a7e45e6b2",
+      "title": "南信合高铁新进展！投资估算额655亿元，工期48个月",
+      "summary": "【大河财立方消息】12月30日，新建南阳至信阳至合肥铁路生态环境影响评价征求意见稿公示。 　　概况信息显示，该项目在采取相应污染防治措施后，项目产生的噪声、振动、生态、废气、废水、固废、电磁等环境影响均能满足相关要求。在充分落实项目设计和本报告书提出的环境保护对策措施的前提下，从生态环境保护的角度",
+      "source": "大河财立方",
+      "url": "https://finance.eastmoney.com/a/202612303968366452.html",
+      "published_at": "2026-12-30 19:34:16",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "d5d0530852c8",
+      "title": "元旦假期深圳铁路预计发送旅客超170万人次",
+      "summary": "21财经12月30日电，记者从深圳铁路部门获悉，2027年元旦假期铁路运输期限为2026年12月31日至2027年1月4日，深圳铁路预计发送旅客177.1万人次，其中深圳北站预计发送旅客119.5万人次。（证券时报）",
+      "source": "21财经",
+      "url": "https://finance.eastmoney.com/a/202612303968398261.html",
+      "published_at": "2026-12-30 17:26:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-31",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "ac5ac10c6f14",
+      "title": "京沪高铁全线628列均为G字头 大站快车增至141列",
+      "summary": "观点网讯：12月30日，全国铁路于12月28日零时起实行2027年一季度列车运行图。京沪高铁全线628列列车全部为G字头，北京南至上海虹桥间首次开行4列一站直达列车，大站快车由89列增至141列，增幅接近六成。 　　航班管家DAST统计显示，昆明至西双版纳、银川至西安、南昌至深圳双向航班量分别由",
+      "source": "观点网",
+      "url": "https://finance.eastmoney.com/a/202612303968087415.html",
+      "published_at": "2026-12-30 16:06:00",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "95732195b820",
+      "title": "元旦期间铁路上海站预计发送旅客228万人次 同比增长2.6%",
+      "summary": "记者从铁路上海站（下辖上海站、上海南站、上海虹桥站、上海松江站、上海西站、南翔北站、安亭北站、安亭西站、金山北站、练塘站）获悉，2027年元旦假期运输期限（2026年12月31日起至2027年1月4日止，共计5天）期间，该站预计发送旅客228万人次，日均45.6万人次，同比增长2.6%",
+      "source": "财联社",
+      "url": "https://finance.eastmoney.com/a/202612303967962297.html",
+      "published_at": "2026-12-30 15:30:59",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-31",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
+    {
+      "id": "a8adeae5c7df",
+      "title": "高铁盯上了民航最赚钱的那批客人",
+      "summary": "高铁正在向民航最不愿意失去的生意发起新一轮挑战。 　　近日，京沪高铁北京南至上海虹桥间首次开行一站直达列车4列，北京和上海之间，最快只需要4小时08分。 　　相比此前最快的列车，这趟高铁只快了10分钟。但随着此次提速，京沪高铁全线的客座能力一下子增加了13%，停站少、速度快的大站快车增加了",
+      "source": "第一财经",
+      "url": "https://finance.eastmoney.com/a/202612303967939233.html",
+      "published_at": "2026-12-30 15:01:16",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": null,
+      "matched_line_ids": [
+        "cn-26-c20ht",
+        "cn-2d-adw0rr"
+      ],
+      "matched_line_names": [
+        "京沪线",
+        "京沪高铁"
+      ],
+      "ai_summary": null
+    },
+    {
+      "id": "cea9d157e5cc",
+      "title": "2027年元旦铁路上海站将迎客流最高峰，预计发送旅客64万人次",
+      "summary": "记者从铁路上海站获悉，铁路2027年元旦运输期限自2026年12月31日起至2027年1月4日止，共计5天，铁路上海站预计发送旅客228万人次，日均45.6万人次，同比增长2.6%。1月1日，该站将迎来假期客流最高峰，预计发送旅客64万人次；1月3日为返程客流最高峰。",
+      "source": "财联社",
+      "url": "https://finance.eastmoney.com/a/202612303967794511.html",
+      "published_at": "2026-12-30 10:29:11",
+      "category": "general",
+      "confidence": 68,
+      "extracted_date": "2026-12-31",
+      "matched_line_ids": [],
+      "matched_line_names": [],
+      "ai_summary": null
+    },
     {
       "id": "a2d675160029",
       "title": "京沪高铁再提速，4小时8分钟一站直达，与航空竞争进入新阶段",
@@ -34,60 +268,6 @@
       "extracted_date": null,
       "matched_line_ids": [],
       "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "bd29e4a382a0",
-      "title": "2027年高铁扩网重塑客运格局 民航直面中短途客流分流考验",
-      "summary": "中经记者路炳阳孙丽朝北京报道 　　航班管家DAST近日发布《2027年高铁扩网对民航市场的分流效应测算报告》（以下简称《报告》）显示，2027年计划通车的高铁新线将对国内民航市场形成实质性分流。该机构筛选出17组铁路项目进行评估，认定其中10组会与民航航线形成正面竞争。 　　《报告",
-      "source": "中国经营报",
-      "url": "https://finance.eastmoney.com/a/202612293966681769.html",
-      "published_at": "2026-12-29 11:32:07",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "a84956792b8a",
-      "title": "主动ETF最新持仓：药明康德获大幅增持，京沪高铁居增持首位",
-      "summary": "据21财经雷达统计，12月29日，共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月28日，主动ETF十大重仓股名单较上期未变；持仓变动个股中，140只获增持、6只新进、572只遭减持。 　　据21财经雷达统计，主动ETF十大重仓股名单较上期未变。持股市值前三位是贵州茅台",
-      "source": "21世纪经济报道",
-      "url": "https://finance.eastmoney.com/a/202612293966575367.html",
-      "published_at": "2026-12-29 09:28:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "0baa35fba0e3",
-      "title": "主动ETF最新加仓京沪高铁、工商银行 新进湘财股份、金证股份",
-      "summary": "今日共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月28日，最新获主动ETF增持的个股共146只，包括京沪高铁、工商银行、邮储银行、中国人保、云天化、中国银行、隆鑫通用、交通银行、北方稀土、紫江企业等。加仓力度居首的是京沪高铁，目前共有5只主动ETF",
-      "source": "21财经",
-      "url": "https://finance.eastmoney.com/a/202612293966437486.html",
-      "published_at": "2026-12-29 08:59:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
       "ai_summary": null
     },
     {
@@ -151,40 +331,6 @@
       "ai_summary": null
     },
     {
-      "id": "ec33365553c7",
-      "title": "全国铁路定新图开新线 流动中国添活力",
-      "summary": "12月28日，全国铁路自零时起实行2027年一季度列车运行图。同日，多地新线投入运营。调图优化、新线开通，一条条铁道串联起发展的脉动，流动中国活力更足。 　　调图后，全国铁路安排图定旅客列车12418列，安排货物列车24068列，旅客列车、货物列车较调图前分别增加219列、94列。",
-      "source": "上海证券报",
-      "url": "https://finance.eastmoney.com/a/202612293966076580.html",
-      "published_at": "2026-12-29 01:29:37",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "a3f9d249197e",
-      "title": "美股存储板块领跌芯片股；古巴宣布与美国断交；京沪高铁首次开行一站直达列车；南京发行Token券；字节通报违规案例丨每经晚参",
-      "summary": "【美股开盘】 　　12月28日，美股三大指数集体低开，道琼斯指数跌0.25%，标普500指数跌0.40%，纳斯达克综合指数跌0.63%。芯片股走低，存储板块领跌，美光科技、海力士、闪迪跌超4%，西部数据、希捷科技跌超2%。美股“科技七巨头”普跌，苹果股价上涨0.34%，谷歌-C股价下跌",
-      "source": "每日经济新闻",
-      "url": "https://forex.eastmoney.com/a/202612283966025350.html",
-      "published_at": "2026-12-28 22:49:36",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
       "id": "5f6f8b90c24d",
       "title": "衡水至黄骅港高铁开通运营",
       "summary": "记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，衡水至黄骅港高速铁路（以下简称“衡港高铁”）将于12月28日开通运营，衡水北站至黄骅港站最快1小时41分钟可达，将为京津冀协同发展注入新动能。 　　据悉，衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县",
@@ -200,124 +346,6 @@
       "matched_line_names": [
         "衡港高速线"
       ],
-      "ai_summary": null
-    },
-    {
-      "id": "e52f0b1203a2",
-      "title": "全国铁路实行2027年一季度列车运行图",
-      "summary": "记者从中国国家铁路集团有限公司（以下简称“国铁集团”）获悉，12月28日零时起，全国铁路实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。 　　国铁集团运输部相关负责人介绍，在2027年一季度运行图中，原最高运行时速350公里的复兴号动车组列车继续沿用",
-      "source": "经济参考网",
-      "url": "https://finance.eastmoney.com/a/202612283965777494.html",
-      "published_at": "2026-12-28 19:20:40",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "6af19fad12d0",
-      "title": "铁路新图实施，元旦假期上海市民坐火车出游提速",
-      "summary": "12月28日，全国铁路实施新运行图，恰逢元旦假期临近，中国铁路上海局集团有限公司（以下简称上铁集团）也发布了2027年元旦假期运输方案，新线路与新运行图，让假期上海市民坐火车出游提速。 　　据上铁集团介绍，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1",
-      "source": "上观新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965951651.html",
-      "published_at": "2026-12-28 19:18:57",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": "2026-12-31",
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "dc69082c09e1",
-      "title": "从“辗转”到“直达”，鲁港高铁直通背后双向联通新机遇",
-      "summary": "12月28日清晨，天色尚暗，G870次列车停靠在青岛站站台，等候首批旅客。 　　6时56分，随着一声汽笛，G870次列车从青岛站发出，一路向南。 　　13小时14分后，它将抵达香港西九龙站。 　　这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。 　　自当天零时起",
-      "source": "海报新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965782140.html",
-      "published_at": "2026-12-28 19:11:00",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "e8505b4f3669",
-      "title": "京沪高铁开进4小时，哪家航司受冲击最大？",
-      "summary": "界面新闻记者 | 陈怡轩 　　“如果价格差不多，我会更倾向于坐高铁。” 　　12月28日，京沪高铁首次开行一站直达列车，中途一站不停，1318公里仅需4小时8分。搭乘今日G14班次列车的一名旅客向界面新闻表示，车厢几乎满员，约有三成旅客正在办公。 　　G14班次列车9时20分从上海虹桥站始发",
-      "source": "界面新闻",
-      "url": "https://finance.eastmoney.com/a/202612283965726748.html",
-      "published_at": "2026-12-28 18:21:41",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [
-        "cn-26-c20ht",
-        "cn-2d-adw0rr"
-      ],
-      "matched_line_names": [
-        "京沪线",
-        "京沪高铁"
-      ],
-      "ai_summary": null
-    },
-    {
-      "id": "6fab418ffabe",
-      "title": "铁路12306会员积分年底会清零吗？积分还能用于办理升席服务",
-      "summary": "据人民日报消息，铁路12306有关负责人介绍，按照现行火车票积分规则，积分从进入账户当天起连续12个月内有效。每笔积分分别计算有效期，到期未兑换的将自动作废。 　　账户积分首次累计达到10000分时，会员即具备兑换车票资格。旅客购票时认准车次上的“兑”字标识，就可以用积分支付，兑换比例为",
-      "source": "21世纪经济报道",
-      "url": "https://finance.eastmoney.com/a/202612283966023668.html",
-      "published_at": "2026-12-28 17:39:52",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "40bb8df562c7",
-      "title": "全国铁路实行新的列车运行图",
-      "summary": "新华财经北京12月28日电（记者叶昊鸣）　记者12月28日从中国国家铁路集团有限公司获悉，全国铁路12月28日零时起实行2027年一季度列车运行图。 　　国铁集团运输部有关负责人介绍，调图后，全国铁路安排图定旅客列车12418列，安排货物列车24068列，旅客列车、货物列车较调图前分别增加",
-      "source": "新华社",
-      "url": "https://finance.eastmoney.com/a/202612283965572026.html",
-      "published_at": "2026-12-28 15:09:21",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "57d7759c5ba6",
-      "title": "全国首发，海辰长时储能柜开启铁路试运，中国储能出海再添新通道",
-      "summary": "12月26日，锂电池储能柜全国铁路试运首发仪式在重庆举行。装载着海辰储能∞Power 6.25MWh 4小时长时储能系统柜的专列，从重庆渝巴物流专用铁路场站鸣笛启程，驶向福建厦门，再转海运发往海外。 　　这是全国首次以整柜形态通过铁路运输储能锂电池，标志着我国大型锂电池储能柜铁路运输实现",
-      "source": "中国能源报",
-      "url": "https://finance.eastmoney.com/a/202612283965564112.html",
-      "published_at": "2026-12-28 14:54:29",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
-      "ai_summary": null
-    },
-    {
-      "id": "4e2cb31fba0a",
-      "title": "国内首条时速200公里客运单线铁路今天通车",
-      "summary": "银川至巴彦浩特铁路12月28日正式建成通车，这也是国内首条时速200公里客运单线铁路，为西部地区高质量发展注入新动能。",
-      "source": "财联社",
-      "url": "https://finance.eastmoney.com/a/202612283965499983.html",
-      "published_at": "2026-12-28 11:47:39",
-      "category": "general",
-      "confidence": 68,
-      "extracted_date": null,
-      "matched_line_ids": [],
-      "matched_line_names": [],
       "ai_summary": null
     },
     {
